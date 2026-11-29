@@ -27,7 +27,7 @@ These are **final-stage scaffolds only**. They have not been deployed, connected
 3. Pre-create secrets: `youtube-oauth-client` (the OAuth web-client JSON), `youtube-oauth-credentials` (empty secret for authorized-user token versions), and `youtube-live-ingest` (empty secret for stream connection data). Grant only the relevant Cloud Run/VM service accounts access; separate secret access where practical.
 4. Deploy `oauth_service.py` behind IAP/owner authentication. Owner visits `/oauth/start`, grants channel-specific access, and returns to `/oauth/callback`. Refresh-token JSON is written to Secret Manager. Do not put the token in GitHub Secrets unless there is a compelling architecture reason; Secret Manager is preferred.
 5. Upload the approved final master and manifest to a private GCS bucket. Verify checksum, duration, frame rate, codec, audio channels, captions, archival rights and credits.
-6. On the VM, install FFmpeg, `gcloud`, `jq`, and this code. Mount/use a private state directory with mode `0700` and `STATE_FILE=/var/lib/old-wiring/live-state.json`.
+6. On the VM, install FFmpeg, `gcloud`, `jq`, and this code. Mount/use a private state directory with mode `0700` and `STATE_FILE=/var/lib/odd-wiring/live-state.json`.
 7. Create one broadcast and one stream (private/unlisted test first):
 
    ```bash
@@ -76,4 +76,4 @@ Colab is suitable for a prototype or short test but its notebook sessions are dy
 
 ### VM process supervision
 
-`old-wiring-ffmpeg.service` is a systemd template for the encoder process. At deployment, set the unprivileged `oldwiring` account, install the script at `/opt/old-wiring/ffmpeg_stream.sh`, create a restricted `/etc/old-wiring/stream.env`, and grant the VM service account access only to the required GCS object and `youtube-live-ingest` secret. Do not put the stream key in the environment file; the script fetches it at runtime from Secret Manager. The final deployment must add an explicit one-shot EOF/complete action to the runbook after FFmpeg exits cleanly.
+`odd-wiring-ffmpeg.service` is a systemd template for the encoder process. At deployment, set the unprivileged `oddwiring` account, install the script at `/opt/odd-wiring/ffmpeg_stream.sh`, create a restricted `/etc/odd-wiring/stream.env`, and grant the VM service account access only to the required GCS object and `youtube-live-ingest` secret. Do not put the stream key in the environment file; the script fetches it at runtime from Secret Manager. The final deployment must add an explicit one-shot EOF/complete action to the runbook after FFmpeg exits cleanly.

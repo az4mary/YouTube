@@ -36,12 +36,12 @@ from googleapiclient.errors import HttpError
 SCOPES = ["https://www.googleapis.com/auth/youtube"]
 OAUTH_SECRET = os.getenv("YOUTUBE_OAUTH_CREDENTIALS_SECRET", "youtube-oauth-credentials")
 INGEST_SECRET = os.getenv("YOUTUBE_LIVE_INGEST_SECRET", "youtube-live-ingest")
-STATE_FILE = pathlib.Path(os.getenv("STATE_FILE", "/var/lib/old-wiring/live-state.json"))
+STATE_FILE = pathlib.Path(os.getenv("STATE_FILE", "/var/lib/odd-wiring/live-state.json"))
 API_SERVICE = "youtube"
 API_VERSION = "v3"
 
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"), format="%(asctime)s %(levelname)s %(message)s")
-log = logging.getLogger("old-wiring-live")
+log = logging.getLogger("odd-wiring-live")
 
 
 def project_id() -> str:
