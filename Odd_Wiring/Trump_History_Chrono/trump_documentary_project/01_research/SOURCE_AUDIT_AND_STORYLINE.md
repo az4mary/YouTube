@@ -1,6 +1,6 @@
 # Source-by-source audit and provisional chronological storyline
 
-**Project:** Old Wiring — *Inside the Life and Career of Donald J. Trump* (working title)  
+**Project:** Odd Wiring — *Inside the Life and Career of Donald J. Trump* (working title)
 **Snapshot:** 29 November 2026  
 **Status:** Phase 3 — Revisions Required. Source audit and storyline development are in progress. Script drafting is not authorized.
 

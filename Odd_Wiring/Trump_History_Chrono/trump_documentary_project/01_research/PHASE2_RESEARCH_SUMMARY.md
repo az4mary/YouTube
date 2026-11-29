@@ -102,7 +102,7 @@ The second-term chapter is especially time-sensitive. By the 28 November 2026 sn
 
 **Recommended selection:** *Inside the Life and Career of Donald J. Trump*.
 
-Rationale: the title directly names the subject, promises an accessible biography, and is broad enough to encompass business, media, politics and both presidencies. The competing 93-point option has a stronger transformation arc but overweights real estate-to-politics compared with the full biographical scope. Score limitations: vidIQ's connected account identified `Mary Allison` / `@maryallison2406`, not Old Wiring / `the approved Old Wiring channel (handle not yet confirmed)`; the scoring could not be personalized to the intended channel. Scores are directional, not expected CTR.
+Rationale: the title directly names the subject, promises an accessible biography, and is broad enough to encompass business, media, politics and both presidencies. The competing 93-point option has a stronger transformation arc but overweights real estate-to-politics compared with the full biographical scope. Score limitations: vidIQ's connected account identified `Mary Allison` / `@maryallison2406`, not Odd Wiring / `@theoddwiring`; the scoring could not be personalized to the intended channel. Scores are directional, not expected CTR.
 
 ## 5. Major research gaps before script lock
 

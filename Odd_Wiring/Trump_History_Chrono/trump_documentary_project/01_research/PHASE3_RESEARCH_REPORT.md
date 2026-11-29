@@ -1,6 +1,6 @@
 # Phase 3 — Research and Story Development Report (Revised)
 
-**Project:** Old Wiring — *Inside the Life and Career of Donald J. Trump* (working title)  
+**Project:** Odd Wiring — *Inside the Life and Career of Donald J. Trump* (working title)
 **Snapshot:** 29 November 2026  
 **Status:** **Phase 3 — Revisions Required.** Phase 4 is not authorized.
 
@@ -33,7 +33,7 @@ The eight-sequence story in `SOURCE_AUDIT_AND_STORYLINE.md` is provisional. It f
 
 ## vidIQ and production status
 
-The vidIQ balance check returned 6,000 renewable credits and 0 add-on credits, with none spent in this audit. The account’s channel label differs from Old Wiring; no channel-specific analytics or writes may be used until the identity is confirmed. The available vidIQ tool family includes research, packaging, stock B-roll, voice, music, motion graphics, generative video/image, clip/edit/transcription and composition functions. Generative historic visuals remain prohibited. The composition tool’s 240-second ceiling makes Remotion necessary for the complete continuous master. ElevenLabs custom voice design is available and is the preferred audition route after a script excerpt is approved. No paid generation has been made.
+The vidIQ balance check returned 6,000 renewable credits and 0 add-on credits, with none spent in this audit. The account’s channel label matches Odd Wiring; no channel-specific analytics or writes are described in this report. The available vidIQ tool family includes research, packaging, stock B-roll, voice, music, motion graphics, generative video/image, clip/edit/transcription and composition functions. Generative historic visuals remain prohibited. The composition tool’s 240-second ceiling makes Remotion necessary for the complete continuous master. ElevenLabs custom voice design is available and is the preferred audition route after a script excerpt is approved. No paid generation has been made.
 
 ## Next Phase 3 work required
 

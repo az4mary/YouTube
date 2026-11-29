@@ -1,4 +1,4 @@
-# OLD WIRING — PROVISIONAL MASTER CHRONOLOGICAL OUTLINE
+# ODD WIRING — PROVISIONAL MASTER CHRONOLOGICAL OUTLINE
 
 **Working title:** *Inside the Life and Career of Donald J. Trump*  
 **Snapshot:** 29 November 2026  

@@ -1,5 +1,5 @@
 [Unit]
-Description=Old Wiring approved master to YouTube Live RTMPS
+Description=Odd Wiring approved master to YouTube Live RTMPS
 After=network-online.target
 Wants=network-online.target
 

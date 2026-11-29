@@ -1,4 +1,4 @@
-# Old Wiring — Trump Documentary Project
+# Odd Wiring — Trump Documentary Project
 
 **Current phase:** Phase 3 — Revisions Required.  
 **Scope:** Full-life chronological history of Donald J. Trump.  
@@ -33,7 +33,7 @@ No script or later production stage may begin until the source-by-source audit a
 - The Select Committee Final Report has been retrieved in the GovInfo HTML edition and partially reviewed; it still requires chapter-by-chapter reading. The original 1973 Fair Housing complaint, standalone *Nathan* ECF 51 order, some remaining court dockets and archival media also remain in the audit queue.
 - The final source-derived storyline will be submitted only after every registered source is either read, deliberately excluded with a reason, or replaced by an accessible authoritative version. No script is authorized yet.
 - Runtime is source-driven; the project has no numerical duration target or cap.
-- The connected vidIQ balance audit reported 6,000 renewable credits and zero credits spent in this revision. The channel identity returned by vidIQ is not reconciled with the approved Old Wiring channel brand, so channel-specific analytics and publishing remain disabled pending owner verification.
+- The connected vidIQ balance audit reported 6,000 renewable credits and zero credits spent in this revision. The channel identity returned by vidIQ is not reconciled with the approved Odd Wiring channel brand, so channel-specific analytics and publishing remain disabled pending owner verification.
 - The final publishing plan includes a cloud-hosted YouTube Live API + RTMPS pipeline with code scaffolds in `05_publish/code_templates/`; nothing is deployed or broadcast now.
 
 

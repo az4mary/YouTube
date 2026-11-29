@@ -1,7 +1,7 @@
-# OLD WIRING — PROJECT BIBLE
+# ODD WIRING — PROJECT BIBLE
 
 **Project:** Full-life chronological documentary on Donald J. Trump  
-**Public brand:** Old Wiring  
+**Public brand:** Odd Wiring
 **Working title:** *Inside the Life and Career of Donald J. Trump*  
 **Research snapshot:** 29 November 2026  
 **Current gate:** Phase 3 — Revisions Required; script not authorized.
@@ -64,7 +64,7 @@ vidIQ’s composition feature is limited to short compositions; it cannot produc
 
 ## Account identity and publishing constraint
 
-The public brand is Old Wiring. The latest vidIQ connected-channel lookup returns a channel label “Odd Wiring” and handle `@theoddwiring`. Because that differs from the approved brand name, channel-specific analytics, metadata changes, uploads, playlists and publishing remain disabled until the exact account/channel is confirmed by the owner. No credentials or tokens are stored in project files.
+The public brand is Odd Wiring. The latest vidIQ connected-channel lookup returns a channel label “Odd Wiring” and handle `@theoddwiring`. No credentials or tokens are stored in project files.
 
 ## Final-stage live broadcast architecture
 

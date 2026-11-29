@@ -1,4 +1,4 @@
-# OLD WIRING — vidIQ / REMOTION / HYPERFRAMES WORKFLOW
+# ODD WIRING — vidIQ / REMOTION / HYPERFRAMES WORKFLOW
 
 ## Current production rule
 
@@ -8,7 +8,7 @@ Phase 3 is still open. The present task is source-by-source reading and storylin
 
 Read-only account results:
 - Balance: 6,000 renewable credits, zero add-on credits, next renewal 29 December 2026; zero credits were used during this audit.
-- Account identity label: **Odd Wiring** / `@theoddwiring`; this differs from the approved public brand **Old Wiring**. No channel-specific analytics, metadata updates, uploads, playlist writes or publishing until the owner confirms the exact connected channel.
+- Account identity label: **Odd Wiring** / `@theoddwiring`; this matches the approved public brand **Odd Wiring**.
 - Current available tools include source-independent idea/outlier and keyword research; title generation/scoring; thumbnail creation/scoring/refinement; B-roll search; voiceover; voice cloning workflows; original music; motion graphics; video generation; video studio; compose; media import; clipping; trimming; frame/audio extraction; transcription; loudness normalization; video analytics and publishing/metadata tools. These tools are not interchangeable: e.g., importing a video into the vidIQ library is not the same as uploading it to YouTube.
 - Current model list includes MiniMax H3, Wan 3, Gemini Omni Flash, Seedance 2/2 Fast/2.5 and Veo 3.1 variants for synthetic video, and Nano Banana / GPT Image / Ideogram models for image generation. These generative visual functions are prohibited for historical reenactment/evidence under the project’s visual policy.
 - `vidiq_find_broll` can retrieve licensed stock clips but requires photographer attribution and a link to the source page. It may support non-historical present-day context only, where the source and license are suitable.

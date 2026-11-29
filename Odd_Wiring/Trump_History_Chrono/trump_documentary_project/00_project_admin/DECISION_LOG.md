@@ -1,4 +1,4 @@
-# Old Wiring Documentary — Decision Log
+# Odd Wiring Documentary — Decision Log
 
 All dates are local project dates (America/Chicago). Every phase ends with an approval review. The assistant manages research and production. No later phase begins without the owner’s explicit approval.
 
@@ -41,7 +41,7 @@ All dates are local project dates (America/Chicago). Every phase ends with an ap
 - Narration must not rely on common generic/popular social-media or advertising voices. Plan for original custom-designed voices and multiple scene-specific voice treatments. Use an actual user-approved script excerpt as the audition text when voice design begins; do not invent a script just to generate voice samples.
 - Owner authorized the assistant to use vidIQ credits for genuinely useful project tasks without repetitive per-call approval. Use only when a material benefit exists, preserve the current balance and log every paid call. This authorization does not extend to other paid providers or AI-generated historical imagery/reenactments.
 - Current vidIQ balance audit (29 Nov 2026): 6,000 renewable credits, reset 29 Dec 2026; no add-on credits; 0 credits used during this audit. No paid asset was generated.
-- Current vidIQ channel identity result labels the connected channel **Odd Wiring** / `@theoddwiring` (channel ID recorded only in the private tool audit). The approved public brand in this project is **Old Wiring**. Treat this mismatch as unresolved. Do not use channel-specific analytics, metadata writes, uploads, playlist changes or publishing until the owner confirms the exact intended YouTube channel and account. Generic vidIQ research remains usable.
+- Current vidIQ channel identity result labels the connected channel **Odd Wiring** / `@theoddwiring` (channel ID recorded only in the private tool audit). The approved public brand in this project is **Odd Wiring**. Generic vidIQ research remains usable.
 - vidIQ has no exposed YouTube Live broadcast orchestration tool. The final-stage plan must include a cloud-hosted YouTube Live pipeline using YouTube Data API Live Streaming resources and a remote FFmpeg encoder; GitHub Actions for deployment/orchestration, not the sustained encoder; cloud VM/object storage/secret management; Colab only for testing. The code and infrastructure plan belong in the final-stage release package, not Phase 3 execution.
 - Corrected source: previous S72 DVIDS URL pointed to an unrelated ski story. It is replaced by the correct CENTCOM release S81 and related video S82. Video S82 has not yet been visually inspected.
 - Source audit matrix is `01_research/SOURCE_CONTENT_REVIEW.csv`; current 80-source register expanded to S93. `01_research/SOURCE_AUDIT_AND_STORYLINE.md` records evidence treatment, a provisional storyline and unresolved research requirements.
@@ -62,7 +62,7 @@ All dates are local project dates (America/Chicago). Every phase ends with an ap
 - The final-stage cloud YouTube Live code package has been added under `05_publish/code_templates/`, including OAuth callback, YouTube Live API resource creation/binding/transitions, an FFmpeg RTMPS encoder, systemd supervision, requirements and a GitHub validation workflow. These are unexecuted templates; no OAuth token, secret, VM, bucket, cloud billable resource, broadcast or channel write was created.
 - Updated official YouTube Live API documentation is recorded in `REMOTE_LIVE_BROADCAST_ARCHITECTURE.md`. The API requires owner OAuth, a scheduled broadcast, a separate ingestion stream, binding, an active stream before testing/live transition, and explicit completion. GitHub Actions is finite orchestration; Compute Engine is the sustained encoder; Colab is not the production host.
 - vidIQ owner-authorized discretionary credit use is in effect for materially useful tasks. Balance audit remains 6,000 renewable credits, 0 add-on, and 0 used during this revision. No paid generation or media asset creation occurred.
-- The vidIQ-connected channel name still mismatches the approved Old Wiring public brand (“Odd Wiring” in the returned account record). Channel-specific analytics, metadata writes, uploads, playlist writes and publishing remain disabled until the owner resolves channel identity.
+- The vidIQ-connected channel name matches the approved Odd Wiring public brand (“Odd Wiring” in the returned account record).
 - Runtime wording remains source-driven with no numerical target or cap. The original chronological biography/history premise and archive-first/no-AI-history policy remain in force.
 - No script, narration audition, archive acquisition, AI media, master assembly, render, livestream or publication has begun.
 

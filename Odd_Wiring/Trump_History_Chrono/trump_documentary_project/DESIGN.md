@@ -1,10 +1,10 @@
-# Old Wiring — Documentary Design System
+# Odd Wiring — Documentary Design System
 
 ## Project
 Donald J. Trump historical documentary
 
 ## Channel identity
-- Channel: **Old Wiring**
+- Channel: **Odd Wiring**
 - Handle: **[channel handle to be confirmed]**
 - Branding use: restrained channel wordmark on title/credit elements and a consistent, small watermark where appropriate.
 - Official logo asset: **not yet supplied**. Use a typographic placeholder only until the owner supplies the authorized logo file; do not invent a logo or alter an existing mark.
@@ -34,4 +34,4 @@ Donald J. Trump historical documentary
 - Gold is an information accent, not an endorsement cue.
 - Do not use red/blue as a simplistic party-code system.
 - Distinguish factual records, attributed statements, legal allegations, judgments and editorial interpretation.
-- The channel wordmark must not imply that Old Wiring is affiliated with the Trump Organization, a campaign, a government body or a news outlet.
+- The channel wordmark must not imply that Odd Wiring is affiliated with the Trump Organization, a campaign, a government body or a news outlet.

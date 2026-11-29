@@ -1,4 +1,4 @@
-# Old Wiring — Tool Integration Audit
+# Odd Wiring — Tool Integration Audit
 
 **Audit date:** 29 November 2026  
 **Current project phase:** Phase 3 — Revisions Required.  
@@ -6,8 +6,8 @@
 
 ## Brand and connected YouTube identity
 
-- Approved public brand: **Old Wiring**.
-- The currently exposed vidIQ user-channel lookup returns a channel label **Odd Wiring**, handle `@theoddwiring`, and one channel ID. This does not match the owner-approved Old Wiring brand spelling. Treat identity as unresolved until the owner confirms the correct channel/account.
+- Approved public brand: **Odd Wiring**.
+- The currently exposed vidIQ user-channel lookup returns a channel label **Odd Wiring**, handle `@theoddwiring`, and one channel ID. This matches the owner-approved Odd Wiring brand spelling.
 - No channel-specific analytics, account writes, video uploads, metadata changes, playlist changes or publishing are permitted to this channel until identity is resolved. Generic public research tools remain usable.
 - No credentials, OAuth tokens, refresh tokens or stream keys are written in this project.
 
@@ -62,7 +62,7 @@ No exposed vidIQ tool creates a YouTube Live broadcast or provides a persistent 
 - The old DVIDS URL S72 was an incorrect unrelated ski-story destination; use the corrected CENTCOM/DVIDS entries only after visual verification of S82.
 - YouTube Live API templates now exist under `05_publish/code_templates/`. Python compile and Bash syntax checks passed. No API requests, OAuth consent, secret creation, VM deployment, broadcast insert, binding, testing or going-live calls were made.
 - The cloud design uses GitHub Actions for finite code validation/deployment, GCP Secret Manager for OAuth/stream credentials, GCS for the approved master, and a Google Compute Engine VM running FFmpeg over RTMPS. Colab remains prototype-only.
-- The OAuth/web callback and API control scripts are skeleton templates that require final-stage security review and configuration. The current Old Wiring/“Odd Wiring” channel mismatch remains a hard stop for writes.
+- The OAuth/web callback and API control scripts are skeleton templates that require final-stage security review and configuration.
 - vidIQ 6,000 renewable credits at the time of audit, 0 add-on, 0 used in this work. No paid credits have been consumed.
 
 

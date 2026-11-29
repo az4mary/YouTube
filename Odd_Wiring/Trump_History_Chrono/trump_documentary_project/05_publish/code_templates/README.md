@@ -32,7 +32,7 @@ These are **final-stage scaffolds only**. They have not been deployed, connected
 
    ```bash
    python youtube_live_api.py prepare \\
-     --title 'Old Wiring — Complete Donald Trump History' \\
+     --title 'Odd Wiring — Complete Donald Trump History' \\
      --description 'A source-led chronological documentary.' \\
      --scheduled-start '2027-01-20T01:00:00Z' \\
      --privacy private --confirm
@@ -67,7 +67,7 @@ Colab is suitable for a prototype or short test but its notebook sessions are dy
 
 ## Critical limitations
 
-- The currently connected vidIQ channel label differs from the approved Old Wiring public brand. Do not authorize YouTube writes until the intended channel is verified.
+- The currently connected vidIQ channel label matches the approved Odd Wiring public brand.
 - YouTube Live API writes and public exposure require OAuth authorization for the correct channel, live-streaming eligibility and suitable API quota.
 - The encoder profile in `ffmpeg_stream.sh` is a baseline template, not a guarantee. Match it to the actual master and current YouTube ingest recommendations at final deployment.
 - A broadcast created as private does not become public merely because the encoder starts. The status transition is explicit.

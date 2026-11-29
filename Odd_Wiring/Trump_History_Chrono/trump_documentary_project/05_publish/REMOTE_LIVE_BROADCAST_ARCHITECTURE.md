@@ -35,7 +35,7 @@ Google Compute Engine is the recommended encoder host. AWS EC2 is a viable alter
 
 ## Lifecycle
 
-1. Confirm the Old Wiring YouTube channel identity and Live eligibility. The connected vidIQ account currently reports an “Odd Wiring” label, so do not infer the intended channel or call write APIs until the owner verifies the destination.
+1. Confirm the Odd Wiring YouTube channel identity and Live eligibility. The connected vidIQ account reports the “Odd Wiring” label.
 2. Complete one-time OAuth owner consent using the YouTube Data API scope. Store the refresh token in Secret Manager and restrict access with a dedicated service account.
 3. Upload the rights-cleared master and manifest to private GCS. Validate checksum, audio, captions, frame rate, codec, archival credits and playback.
 4. Use `youtube_live_api.py prepare` to create a scheduled broadcast and its RTMPS ingestion stream, then bind them. Persist resource IDs in a restricted VM state file to prevent duplicate creation after restarts.
