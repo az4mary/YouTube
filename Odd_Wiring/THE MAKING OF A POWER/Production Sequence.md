@@ -48,7 +48,7 @@ Our previous approval gates should not prevent improvements. If an approved stag
 
 **13** — Quality Control, Mastering & Delivery
 
-This is the order I recommend we adopt going forward.
+**Framework v2 status — PROPOSED.** The opening is the pilot for a reusable chapter-to-master workflow. Existing creative and storyboard approvals govern the current opening. New technical decisions and stage deliverables receive their own approvals.
 
 # **01 - Historical Research & Fact Verification**
 
@@ -75,11 +75,11 @@ No script claim that materially affects the historical narrative should proceed 
 
 # **02 - Narrative & Creative Direction**
 
-*Establish the story, emotional arc, visual language, pacing, audience experience and write every spoken word.*
+*Establish the story, emotional arc, visual language, pacing, and audience experience. Stage 03 owns the spoken-word script.*
 
 `16:9` `Widescreen`` ``Documentary` `Cinematic`
 
-This should remain the creative authority—not a technical production manual, add a documentary editorial framework to make it reusable across every episode.
+This stage governs the creative and editorial direction for each episode. Stage 05 owns the technical production specification.
 
 ### **Editorial & Documentary Principles**
 
@@ -134,13 +134,13 @@ The opening should make the audience curious about one central question:
 | Music | Orchestral tension, atmospheric |
 | Pacing | Slow opening, gradual acceleration |
 | Audience | General documentary audience |
-| Target duration | 90 seconds |
+| Initial concept duration | 90 seconds. See the approved opening range below. |
 | Resolution | 3840 × 2160 preferred |
 | Aspect ratio | 16:9 |
 
 ## **2. The emotional architecture**
 
-The opening will have five movements.
+The opening has five movements. The timecodes below describe the initial creative concept. Stage 04 holds the approved storyboard timecodes.
 
 **ACT I — THE IMAGE OF POWER**
 
@@ -174,7 +174,7 @@ Reveal the starting point of the actual biography. Return to June 14, 1946, and 
 
 ## **3. Music and sound identity**
 
-The soundtrack should develop through the introduction rather than simply play continuously.
+The soundtrack should develop with the introduction. These cues reflect the original concept timing. Stage 08 will retime them against the recorded narration.
 
 | Time | Audio direction |
 | --- | --- |
@@ -272,7 +272,7 @@ We will not invent private conversations, thoughts, or events and present them a
 
 ## **6. Review and approval**
 
-Before we proceed to Production 02 (Storyboard), I'd like you to review the creative direction.
+This review records the original creative decisions. Stage 04 contains the approved storyboard.
 
 ### **Introduction — Creative approval**
 
@@ -299,13 +299,13 @@ Before we proceed to Production 02 (Storyboard), I'd like you to review the crea
 
 **4. Your decision**
 
-- [x] Approve — proceed to Storyboard (02)
+- [x] Approve — proceed to Stage 04 (Storyboard)
 - [ ] Revise — I want to make changes
 - [ ] Rewrite — take a different creative direction
 
 **5. Production status**
 
-**01. Narrative & Creative Direction**
+**Stage 02 · Narrative & Creative Direction**
 
 APPROVED — LOCKED
 
@@ -339,7 +339,7 @@ Deep, authoritative voice
 - **Music:** Atmospheric orchestral tension with a gradual build.
 - **Narrative objective:** Introduce Donald Trump through the world and family that preceded his public persona, ending with the beginning of his story in Queens.
 
-# **03 - Script & Narration Development **
+# **03 - Script & Narration Development**
 
 - Narration written against verified historical facts.
 - Narration source/claim traceability.
@@ -356,7 +356,9 @@ Script Master vX — the authoritative approved narration version. Every subsequ
 
 ## **1. Complete spoken-word narration**
 
-Estimated runtime: 90–100 seconds, depending on delivery speed and pauses.
+The narration draft originally estimated 90–100 seconds. The approved storyboard runs 02:13. Stage 08 will measure the actual narration and reconcile it with the storyboard.
+
+**Script Master version and release status:** Assign a version and record explicit script approval and claim-ledger references before recording. The text below is the narration baseline used in the approved storyboard.
 
 ```markdown
 # THE MAKING OF A POWER
@@ -500,6 +502,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:00–00:04 · 4 sec
 
+- **Purpose and source intent:** Establish the scale and mystery of power. Contemporary Manhattan footage sets the atmosphere.
 - **Visual:** Black screen. A faint city rumble begins. Manhattan emerges through darkness.
 - **Camera:** Slow aerial push forward toward the skyline.
 - **Lighting:** Deep blue-black shadows, isolated building lights.
@@ -511,6 +514,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:04–00:09 · 5 sec
 
+- **Purpose and source intent:** Turn the skyline into an architectural image of power. Use contemporary architecture footage.
 - **Visual:** Low-angle view of skyscrapers towering overhead.
 - **Camera:** Slow vertical tilt upward.
 - **Narration:** *“Sometimes, it rises above the streets in steel and glass.”*
@@ -521,6 +525,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:09–00:17 · 8 sec
 
+- **Purpose and source intent:** Suggest wealth and influence through contemporary office imagery used symbolically.
 - **Visual:** Office windows, city lights, silhouettes, close-up of architectural details.
 - **Camera:** Slow lateral movement; selective focus.
 - **Narration:** *“Sometimes, it is built quietly, behind closed doors, through money, property, influence, and generations of ambition.”*
@@ -535,6 +540,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:17–00:25 · 8 sec
 
+- **Purpose and source intent:** Shift from the metaphor to a historical city setting. Use verified period Manhattan imagery with a restrained push or parallax.
 - **Visual:** Historic Manhattan street footage or archival photograph; cars, pedestrians, city movement.
 - **Camera:** Slow push-in on archival image with subtle parallax.
 - **Narration:** *“And sometimes, its story begins long before the world is paying attention.”*
@@ -546,6 +552,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:25–00:34 · 9 sec
 
+- **Purpose and source intent:** Present New York across eras. Layer the period skyline, any modern insert, and the original location label with their identities intact.
 - **Visual:** Manhattan skyline, old footage transitioning into modern skyline.
 - **Camera:** Slow aerial drift.
 - **Narration:** *“New York. A city where fortunes are made, empires rise, and ambition is measured against the skyline.”*
@@ -557,6 +564,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:34–00:46 · 12 sec
 
+- **Purpose and source intent:** Make the change in geography legible. Use an original borough map and a verified period Queens image.
 - **Visual:** Animated map moves from Manhattan eastward to Queens; dissolve to residential houses.
 - **Camera:** Smooth digital map zoom.
 - **Narration:** *“But before the towers, before the headlines, before the name became a global brand, there was Queens. And there was a family.”*
@@ -572,6 +580,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:46–00:51 · 5 sec
 
+- **Purpose and source intent:** Identify the person who built the family business. Use a verified archival portrait with its date and context recorded.
 - **Visual:** Archival portrait of Fred Trump, then a subtle slow zoom.
 - **Camera:** Slow push toward portrait.
 - **Narration:** *“At the center of that family was Fred Trump…”*
@@ -583,6 +592,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 00:51–01:00 · 9 sec
 
+- **Purpose and source intent:** Show the residential scale of the business. Use verified period building or construction imagery, with borough identifiers tied to the source.
 - **Visual:** Archival residential buildings, construction, property, streets of Brooklyn and Queens.
 - **Camera:** Layered parallax across archival stills and footage.
 - **Narration:** *“…a real estate developer who had already established a successful business constructing and managing residential properties across New York.”*
@@ -594,6 +604,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:00–01:08 · 8 sec
 
+- **Purpose and source intent:** Connect the residential portfolio to the idea of inheritance. Separate archival or contextual images from the original gold-line graphic.
 - **Visual:** Rows of apartment buildings → architectural blueprint → family photo texture.
 - **Camera:** Slow zoom out.
 - **Narration:** *“His business would provide his family with wealth, opportunity, and a foundation that few could claim.”*
@@ -609,6 +620,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:08–01:18 · 10 sec
 
+- **Purpose and source intent:** Move the emphasis from the family business to the son. Use a verified, age-appropriate photograph and a gradual reveal from shadow.
 - **Visual:** Family/business imagery recedes. A young Donald photograph slowly emerges.
 - **Camera:** Slow reveal from darkness.
 - **Narration:** *“But one of his children would eventually seek something beyond the world his father had built.”*
@@ -619,6 +631,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:18–01:30 · 12 sec
 
+- **Purpose and source intent:** Name and establish the young Donald. Use age-appropriate archival imagery and an original name label.
 - **Visual:** Young Donald archival photo; alternate between photo and period environment.
 - **Camera:** Slow push-in, slight film movement.
 - **Narration:** *“His name was Donald John Trump. Born into an established real estate family, he would grow up surrounded by money, competition, business, and expectations.”*
@@ -630,6 +643,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:30–01:42 · 12 sec
 
+- **Purpose and source intent:** Foreshadow the move from Queens residential property to Manhattan commercial development. Keep the period-to-modern progression legible.
 - **Visual:** Queens buildings transition toward Manhattan towers; archival-to-modern progression.
 - **Camera:** Forward motion, accelerating slightly.
 - **Narration:** *“His journey would take him from Queens to Manhattan, from residential properties to ambitious commercial developments. And eventually, far beyond the world of real estate.”*
@@ -644,6 +658,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:42–01:49 · 7 sec
 
+- **Purpose and source intent:** Return to the historical setting before the birth reveal. Use verified period Queens imagery.
 - **Visual:** Black screen → faint grain → one dim light → Queens archival street.
 - **Camera:** Slow push toward the street.
 - **Narration:** *“But to understand the man, we must first understand the world that produced him.”*
@@ -654,6 +669,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:49–01:58 · 9 sec
 
+- **Purpose and source intent:** Narrow the focus to childhood. Any symbolic sidewalk or silhouette needs a clear source treatment and must never identify a stand-in as Donald.
 - **Visual:** Residential street, a child-sized silhouette or empty sidewalk, archival family-era imagery.
 - **Camera:** Slow and almost motionless.
 - **Narration:** *“Not the billionaire. Not the television personality. Not the politician. The boy.”*
@@ -664,6 +680,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 01:58–02:05 · 7 sec
 
+- **Purpose and source intent:** Reveal the story's starting date and place with original typography aligned to the timed narration.
 - **Visual:** Date appears in Ivory type.
 - **Text animation:** Two lines build in sequence, then hold until the dissolve into the title. Each fades up slowly and settles with a barely perceptible drift; no bounce, glow, or flicker.
   - `JUNE 14, 1946`: fades in as the narrator says the date (about 01:58). Ivory, bold uppercase sans-serif.
@@ -677,6 +694,7 @@ The storyboard translates the approved narration into a visual sequence. Every s
 
 02:05–02:13 · 8 sec
 
+- **Purpose and source intent:** Close the opening and lead into Chapter 01. Use an original title composition with the approved two-stage reveal.
 - **Visual:** Dark background, subtle grain, thin gold line.
 - **Animation:** Title builds in two stages.
   - **Stage 1 (02:05–02:08):** `DONALD TRUMP` fades up alone in Ivory while the thin Antique gold line draws outward from the center.
@@ -720,40 +738,88 @@ Items to verify during production
 
 ## **5. Review and approval**
 
-Before we proceed to **Production 03 - Shot List **, I'd like you to review the Storyboard.
+### **Stage 04 status**
 
-### **Production 02 status**
+APPROVED — LOCKED for the opening's frame order, visuals, title reveal, and 02:13 picture timing. The production-awareness notes annotate that baseline. Reopen and reapprove any proposed change to it. Stage 05 precedes final approval of Stage 06.
 
-**02 - Storyboard**
+# **05 - Technical Architecture & Production Specification**
 
-APPROVED — LOCKED
+Set the technical baseline before finalizing the shot list and asset acquisition. Approve series standards once and record any episode-specific exceptions in the decision register.
 
-# **03 - Shot List**
+## **Master production standards**
+
+These are proposals for formal approval. The storyboard's approved picture timing remains the 02:13 reference while the frame rate and frame boundaries are evaluated.
+
+| Specification | Proposed baseline |
+| --- | --- |
+| Platform and aspect ratio | YouTube, 16:9 |
+| Master resolution | 3840 × 2160 UHD |
+| Frame rate | 23.976 fps (24000/1001). Confirm the render and delivery path before approval. |
+| Audio production and master | 48 kHz, 24-bit |
+| Master environment | Remotion with React and TypeScript |
+| Timeline | Frame-accurate composition with approved source and VO timing |
+| Color and finishing | Controlled, consistent finishing that preserves source identity |
+
+## **Project architecture**
+
+- **Master timeline** — Assemble narrative acts, approved narration, picture, graphics, and audio in one Remotion project.
+- **Reusable components** — Titles, dates, lower thirds, maps, timelines, diagrams, image movement, compositing, transitions, and disclosure labels.
+- **Media handling** — Track archival, stock, original graphic, and reconstruction layers separately. Record source characteristics and any conversion in Stage 07.
+- **Review and rendering** — Use timeline previews and review renders to verify components, then finish and check the actual master in Stages 12–13.
+
+## **Remotion resources and tool integration**
+
+| Resource | Intended use |
+| --- | --- |
+| `npx create-video` and [Remotion templates](https://www.remotion.dev/templates) | Evaluate starter project structures. |
+| [Remotion Elements](https://www.remotion.dev/elements) | Evaluate reusable production components. |
+| [Remotion Effects](https://www.remotion.dev/docs/effects) | Evaluate effects and finishing methods. |
+| [Remotion Transitions](https://www.remotion.dev/docs/transitioning) | Build controlled scene transitions. |
+| [Video matting](https://www.remotion.dev/docs/video-matting-guide) | Test foreground separation and compositing. |
+| HyperFrames | Prototype specialized scenes when there is a production benefit. Render and validate output before integrating it into the Remotion master under Stage 10. |
+
+## **Technical decision register**
+
+| Decision | Method or tool | Reason | Limitations or verification needed | Status | Affected stages |
+| --- | --- | --- | --- | --- | --- |
+| Master frame rate | 23.976 fps (24000/1001) | Proposed cinematic cadence | Verify frame alignment, source conversion, and export through the selected pipeline. | Proposed | 05–13 |
+| Master environment | Remotion with React and TypeScript | Reusable, frame-based documentary composition | Verify representative shots, preview behavior, and full render. | Proposed | 05–13 |
+| Specialist scene tool | HyperFrames output integrated into Remotion | Optional scene-specific production benefit | Prototype and verify visual quality, timing, compatibility, and maintenance cost. | Proposed | 05, 10, 12 |
+
+Record new decisions as Proposed, Approved, or Rejected, with their rationale, limitations, and affected stages.
+
+**Deliverable and approval gate** — Approve the master technical specification, project architecture, component plan, rendering standards, and decision register before approving the Stage 06 execution plan.
+
+# **06 - Shot List & Visual Execution Plan**
 
 *Identify exactly what needs to be created, sourced, animated, or edited. Map every narration segment to individual footage, graphics, camera shots, and durations.*
 
-**Production 03 objective:** Translate every storyboard frame into an executable filming, sourcing, graphics, animation, and editing plan.
+**Stage 06 objective:** Translate every storyboard frame into an executable filming, sourcing, graphics, animation, and editing plan.
 
 This stage is the bridge between the storyboard and actual production. We are no longer deciding what the audience sees—we are specifying exactly **what needs to be obtained or created, how it will be shot or built, how it moves, and how it connects to narration**.
 
 ## **1. Production specifications**
 
-| Specification | Locked requirement |
+| Specification | Opening baseline or decision status |
 | --- | --- |
 | Platform | YouTube |
 | Canvas | 16:9 |
 | Resolution | 3840 × 2160 (4K master) |
-| Frame rate | 24 fps cinematic |
+| Frame rate | 23.976 fps (24000/1001) proposed in Stage 05. Frame boundaries remain pending approval. |
 | Total duration | 02:13 (133 sec) |
 | Visual style | Premium cinematic historical documentary |
 | Voiceover | Deep, authoritative, measured |
-| Narration | Locked Production 01 script |
-| Storyboard | Locked Production 02 |
+| Narration | Stage 03 narration baseline. Actual VO timing and cue approval belong to Stage 08. |
+| Storyboard | Approved Stage 04 frame order, visuals, and 02:13 picture timing |
 | Color identity | Midnight, Slate, Antique Gold, Ivory, White |
 | Editing approach | Slow cinematic movement, restrained transitions |
 | Archive treatment | Distinguishable from illustrative/reconstructed visuals |
 
 ## **2. Master shot list — all 16 frames**
+
+Each entry identifies the shot window, corresponding script passage, purpose and visual, source layers, acquisition or creation needs, camera and motion, graphics, transition, and audio cues. Record shot-specific compositing, disclosure, and technical exceptions where they apply. Each shot's incoming transition follows the preceding shot's outgoing transition. Shot-specific graphics, compositing, and disclosure are required where the entry calls them out.
+
+Shot windows include their start and exclude their end. Transition overlaps are placed around those edit points within the approved runtime. For handoff, attach approved frame boundaries and transition lengths after Stage 05, layer-level asset IDs and disclosure status from Stage 07, and exact VO and cue positions from Stage 08. Audio cues below are provisional until the narration is recorded and timed.
 
 ### **ACT I — IMAGE OF POWER**
 
@@ -763,28 +829,31 @@ This stage is the bridge between the storyboard and actual production. We are no
 
 00:00–00:04 · 4s
 
-- Source: Manhattan aerial stock or licensed footage.
-- Edit: Fade from black, slow push-in.
-- Overlay: Grain, atmospheric haze, subtle vignette.
-- Audio: Drone + city ambience.
+- **Narration:** “Power has an address.”
+- **Visual and purpose:** Establish the scale and mystery of power as Manhattan emerges from black.
+- **Source layers:** B — Licensed contemporary Manhattan aerial.
+- **Execution and transition:** M01 slow push-in. Atmospheric haze and a subtle vignette, subject to the source. T01 fades from black. T06 cuts to S02.
+- **Provisional audio:** Drone and city ambience.
 
 **S02 · Steel and glass**
 
 00:04–00:09 · 5s
 
-- Source: Skyscraper architecture footage.
-- Edit: Tilt or vertical move.
-- Transition: Architectural line match cut.
-- Audio: Low impact at reveal.
+- **Narration:** “Sometimes, it rises above the streets in steel and glass.”
+- **Visual and purpose:** Emphasize height and scale with a low-angle architecture shot.
+- **Source layers:** B — Contemporary skyscraper architecture footage.
+- **Execution and transition:** M03 vertical reveal. T03 match cut into S03 along the architectural lines.
+- **Provisional audio:** Low impact at the reveal.
 
 **S03 · Behind closed doors**
 
 00:09–00:17 · 8s
 
-- Source: Office glass, building details, city reflections.
-- Edit: Slow lateral drift.
-- Graphics: None; visual metaphor only.
-- Transition: Dissolve to historic Manhattan.
+- **Narration:** “Sometimes, it is built quietly, behind closed doors, through money, property, influence, and generations of ambition.”
+- **Visual and purpose:** Suggest private wealth and influence through office glass, building details, and reflections.
+- **Source layers:** B — Contemporary architecture and office footage used symbolically.
+- **Execution and transition:** M02 lateral drift. T02 dissolve into historic Manhattan.
+- **Provisional audio:** Subtle piano entry.
 
 ### **ACT II — THE CONTRAST**
 
@@ -794,29 +863,31 @@ This stage is the bridge between the storyboard and actual production. We are no
 
 00:17–00:25 · 8s
 
-- Source: Verified 1940s Manhattan archival street footage or still.
-- Edit: Slow Ken Burns push.
-- Pause: 2-second visual hold after narration.
-- Transition: Dissolve into next shot.
+- **Narration:** “And sometimes, its story begins long before the world is paying attention.”
+- **Visual and purpose:** Bring the audience into historical Manhattan with street-level movement.
+- **Source layers:** A — Verified 1940s Manhattan street footage or still.
+- **Execution and transition:** M01 slow push. Hold the picture for the approved two-second pause, then T02 dissolve into S05.
+- **Provisional audio:** Soft piano and distant traffic. Confirm the pause in Stage 08.
 
 **S05 · The city of ambition**
 
 00:25–00:34 · 9s
 
-- Source: Period skyline archival + modern skyline insert if needed.
-- Edit: Period-to-modern transition, restrained.
-- Text: `NEW YORK` appears on the spoken city name; fade by approx. 00:29.
-- Transition: Dissolve into map.
+- **Narration:** “New York. A city where fortunes are made, empires rise, and ambition is measured against the skyline.”
+- **Visual and purpose:** Establish New York and contrast period and modern skylines.
+- **Source layers:** A — Verified period skyline. B — Contemporary skyline insert where used. C — G02 location label.
+- **Execution and transition:** M02 slow aerial drift. Show serif `NEW YORK` on the spoken city name and fade by about 00:29. T02 into the borough map.
+- **Provisional audio:** Gradual string swell.
 
 **S06 · Manhattan to Queens**
 
 00:34–00:46 · 12s
 
-- Source: Custom animated borough map.
-- Graphics: Manhattan and Queens highlighted.
-- Animation: Camera zoom/pan east toward Queens.
-- End asset: Queens period neighborhood image.
-- Transition: Map dissolves into archival residential street.
+- **Narration:** “But before the towers, before the headlines, before the name became a global brand, there was Queens. And there was a family.”
+- **Visual and purpose:** Move east from Manhattan to Queens and introduce the residential setting.
+- **Source layers:** C — G01 original 2D borough map and G08 serif `QUEENS, NEW YORK` label. A — Verified period Queens residential image.
+- **Execution and transition:** M05 map pan and zoom with Manhattan and Queens highlighted. T02 from map to archival residential street.
+- **Provisional audio:** Pull the music back and introduce neighborhood ambience.
 
 ### **ACT III — THE INHERITANCE**
 
@@ -826,28 +897,31 @@ This stage is the bridge between the storyboard and actual production. We are no
 
 00:46–00:51 · 5s
 
-- Source: Verified Fred Trump archival photograph.
-- Edit: Slow push-in.
-- Text: `FRED TRUMP`
-- Transition: Portrait dissolves into buildings.
+- **Narration:** “At the center of that family was Fred Trump,”
+- **Visual and purpose:** Identify Fred Trump with a verified period portrait.
+- **Source layers:** A — Verified Fred Trump archival photograph. C — G03 `FRED TRUMP` name label.
+- **Execution and transition:** M01 slow push-in. T02 dissolve into the residential buildings.
+- **Provisional audio:** Low bass pulse enters.
 
 **S08 · The real estate foundation**
 
 00:51–01:00 · 9s
 
-- Source: Verified housing projects, apartment buildings, construction photographs.
-- Edit: Three-image sequence with slow parallax.
-- Graphics: Optional borough/location labels.
-- Transition: Facade match cut.
+- **Narration:** “a real estate developer who had already established a successful business constructing and managing residential properties across New York.”
+- **Visual and purpose:** Show the residential business through three verified housing, apartment, or construction images.
+- **Source layers:** A — Verified project imagery. C — G09 borough outlines and subtle serif labels for verified locations.
+- **Execution and transition:** M04 restrained layered parallax. T03 facade match cut.
+- **Provisional audio:** Light construction ambience under music.
 
 **S09 · Wealth and inheritance**
 
 01:00–01:08 · 8s
 
-- Source: Residential properties, historical blueprints, street imagery.
-- Graphics: Thin gold line connecting property elements.
-- Edit: Layered composite / parallax.
-- Transition: Gold line carries into next act.
+- **Narration:** “His business would provide his family with wealth, opportunity, and a foundation that few could claim.”
+- **Visual and purpose:** Connect the business's residential holdings to the idea of inheritance.
+- **Source layers:** A — Verified period residential imagery or blueprints. B — Contextual street imagery if needed. C — G04 gold-line graphic.
+- **Execution and transition:** M04 layered parallax and slow pullback. T04 carries the line into S10.
+- **Provisional audio:** Strings begin rising.
 
 ### **ACT IV — AMBITION**
 
@@ -857,27 +931,31 @@ This stage is the bridge between the storyboard and actual production. We are no
 
 01:08–01:18 · 10s
 
-- Source: Verified young Donald Trump photograph, period appropriate.
-- Edit: Reveal from shadow; slow push.
-- Transition: Focus pull / dissolve.
+- **Narration:** “But one of his children would eventually seek something beyond the world his father had built.”
+- **Visual and purpose:** Shift from the family business to the young Donald.
+- **Source layers:** A — Verified age-appropriate photograph. C — G04 carryover from S09.
+- **Execution and transition:** M01 slow push from shadow. Resolve the line at the edge of the portrait and fade it out. T07 transitions into S11 by reducing a soft blur to sharp focus on the portrait.
+- **Provisional audio:** Music becomes more assertive.
 
 **S11 · Donald John Trump**
 
 01:18–01:30 · 12s
 
-- Source: Verified archival portrait(s) from appropriate age.
-- Edit: One hero portrait, optional second image.
-- Text: `DONALD JOHN TRUMP`
-- Audio: Music gradually intensifies.
+- **Narration:** “His name was Donald John Trump. Born into an established real estate family, he would grow up surrounded by money, competition, business, and expectations.”
+- **Visual and purpose:** Introduce the young Donald with a hero portrait and a period image if useful.
+- **Source layers:** A — Verified age-appropriate portrait and optional second period image. C — G05 `DONALD JOHN TRUMP` label.
+- **Execution and transition:** M01 slow push with slight film movement appropriate to the source. T02 fade into the moving city shot.
+- **Provisional audio:** Music intensifies as restrained percussion enters.
 
 **S12 · The road ahead**
 
 01:30–01:42 · 12s
 
-- Source: Queens residential → Manhattan commercial architecture.
-- Edit: Progressive visual evolution.
-- Camera: Forward motion; slightly increasing momentum.
-- Transition: Cut to black on build.
+- **Narration:** “His journey would take him from Queens to Manhattan, from residential properties to ambitious commercial developments. And eventually, far beyond the world of real estate.”
+- **Visual and purpose:** Foreshadow the move from Queens residential property to Manhattan commercial architecture.
+- **Source layers:** A — Verified period Queens residential imagery. B — Contemporary Manhattan commercial architecture footage.
+- **Execution and transition:** M07 forward movement, gradually accelerating. Keep the period-to-modern progression legible. T05 on the musical peak.
+- **Provisional audio:** Orchestral build and rhythmic pulses.
 
 ### **ACT V — THE BEGINNING**
 
@@ -887,42 +965,45 @@ This stage is the bridge between the storyboard and actual production. We are no
 
 01:42–01:49 · 7s
 
-- Source: Queens period street archival footage/photo.
-- Edit: Fade from black; slow push.
-- Audio: Music drops to low drone.
-- Transition: Soft dissolve.
+- **Narration:** “But to understand the man, we must first understand the world that produced him.”
+- **Visual and purpose:** Return from black to the historical setting before the birth reveal.
+- **Source layers:** A — Verified period Queens street footage or photograph.
+- **Execution and transition:** T01 fade up from black into M01 slow push. Preserve existing source texture. T02 soft dissolve.
+- **Provisional audio:** Drop the music to a low drone.
 
 **S14 · The boy**
 
 01:49–01:58 · 9s
 
-- Source: Historically appropriate Queens footage or still.
-- Alternative: Symbolic empty sidewalk; no fabricated Donald footage.
-- Edit: Slow, almost motionless.
-- Transition: Fade to black.
+- **Narration:** “Not the billionaire. Not the television personality. Not the politician. The boy.”
+- **Visual and purpose:** Narrow to childhood using a period Queens street or symbolic empty sidewalk.
+- **Source layers:** A — Verified period footage or still. B — Empty contemporary sidewalk if clearly contextual. D — Any recreated sidewalk or silhouette, labeled `ILLUSTRATIVE RECONSTRUCTION`. A stand-in cannot be presented as Donald.
+- **Execution and transition:** M06 nearly motionless hold, then T07 fade to black into S15.
+- **Provisional audio:** Sparse piano and near-silence between phrases.
 
 **S15 · The date**
 
 01:58–02:05 · 7s
 
-- Source: Original motion graphic.
-- Stage 1: `JUNE 14, 1946` — bold sans-serif fade-in.
-- Stage 2: `QUEENS, NEW YORK` — elegant serif beneath.
-- Hold, then dissolve.
+- **Narration:** “June 14, 1946. Queens, New York. This is where the story begins.”
+- **Visual and purpose:** Reveal the date and place with restrained original typography.
+- **Source layers:** C — G06 date and location graphic.
+- **Execution and transition:** M06 hold. Fade in bold sans-serif `JUNE 14, 1946` on the date, then fade in serif `QUEENS, NEW YORK` on the place. Hold and T02 dissolve into the title.
+- **Provisional audio:** One low impact with reverb. Check the lead-in silence and the exact reveals against Stage 08.
 
 **S16 · Series title reveal**
 
 02:05–02:13 · 8s
 
-- Source: Original Remotion title composition.
-- Stage 1: `DONALD TRUMP` + gold line.
-- Stage 2: `THE MAKING OF A POWER`.
-- Subtitle: `A DOCUMENTARY SERIES · CHAPTER OPENING`.
-- End: Fade / transition into Chapter 01.
+- **Narration:** The storyboard specifies a title card at this point. Confirm any spoken title with the Script Master before recording.
+- **Visual and purpose:** Close on the approved two-stage title reveal.
+- **Source layers:** C — G07 original Remotion title composition.
+- **Execution and transition:** M06 hold. Reveal `DONALD TRUMP` and the center-out gold line, then `THE MAKING OF A POWER` and `A DOCUMENTARY SERIES · CHAPTER OPENING`. T07 fade to black for Chapter 01.
+- **Provisional audio:** Final orchestral impact with controlled decay.
 
 ## **3. Asset type & acquisition instructions**
 
-Every shot will be assigned one of four production types so we know exactly how it will be made.
+Classify each source layer using the four categories below. Stage 07 records the final classification, evidence, intended use, and rights of each acquired or created asset.
 
 **A — ARCHIVAL**
 
@@ -930,7 +1011,7 @@ Real historical photography, film, documents, buildings, people.
 
 **B — LIVE / STOCK**
 
-Licensed contemporary footage used for atmosphere or context.
+Contemporary real-world footage and stock used for atmosphere or context, with licenses and credits recorded where required.
 
 **C — MOTION GRAPHICS**
 
@@ -938,16 +1019,16 @@ Custom maps, typography, data graphics, transitions, diagrams.
 
 **D — ILLUSTRATIVE / RECONSTRUCTION**
 
-Symbolic or recreated imagery, never misrepresented as actual historical footage.
+AI-generated imagery, recreated environments, and other reconstructions. Apply the on-screen `ILLUSTRATIVE RECONSTRUCTION` label to Type D footage consistently.
 
 ### **Visual differentiation rules**
 
 | Type | Treatment |
 | --- | --- |
-| Archival | Natural archive characteristics; source-specific restoration; authentic aspect ratio considered |
-| Contemporary stock | Cinematic grade, but no false historical implication |
-| Motion graphics | Clean Slate/Midnight surfaces, Antique Gold accents |
-| Reconstruction | Clearly distinct visual treatment or discreet `ILLUSTRATIVE RECONSTRUCTION` label |
+| Archival | Preserve source identity and respect the original aspect ratio where appropriate. Restore to suit the individual source. |
+| Contemporary stock | Grade for the series while keeping the modern source legible. Avoid simulated archival grain or aging. |
+| Motion graphics | Use the series visual system, with Slate or Midnight surfaces and Antique Gold accents. |
+| Reconstruction | Use the on-screen `ILLUSTRATIVE RECONSTRUCTION` label and keep the treatment visually distinct. |
 
 Final treatment will be chosen after the actual assets are selected. Avoid artificially colorizing archival images unless there's a specific creative and historical justification.
 
@@ -979,7 +1060,15 @@ Map zoom and pan with a clearly defined destination. Used only for the Manhattan
 
 Nearly static. Used for the date and final title reveal to let typography carry the scene.
 
-**Motion rule:** Motion should be felt, not noticed. No aggressive zooms, overshooting, whip pans, random shake, or template-style transitions.
+**Preset M07 — Tracking movement**
+
+Use forward or lateral footage movement with controlled pacing. Match direction across inserts where the sequence calls for it.
+
+**Preset M08 — Custom movement**
+
+Record an approved shot-specific movement, its timing, and the property being animated before implementation.
+
+**Motion rule:** Keep moves restrained. Avoid aggressive zooms, overshooting, whip pans, random shake, and template-style transitions.
 
 ## **5. Graphics & typography implementation**
 
@@ -1008,7 +1097,7 @@ A DOCUMENTARY SERIES · CHAPTER OPENING
 - **Primary titles:** Heavy uppercase sans-serif; high readability.
 - **Secondary labels:** Elegant serif; smaller, restrained.
 - **Historical dates:** Large bold sans-serif.
-- **Location labels:** Elegant serif or restrained uppercase small label.
+- **Location labels:** Use the series' elegant serif consistently for locations, including borough, map, and on-screen location labels.
 - **Tracking:** Slightly expanded letter spacing on cinematic title cards.
 - **Safe area:** Keep all titles away from the edges and within YouTube-safe framing.
 
@@ -1023,6 +1112,8 @@ A DOCUMENTARY SERIES · CHAPTER OPENING
 | G05 | `DONALD JOHN TRUMP` name label | S11 |
 | G06 | Date reveal | S15 |
 | G07 | Main series title | S16 |
+| G08 | `QUEENS, NEW YORK` location label | S06 |
+| G09 | Borough outlines and verified location labels | S08 |
 
 ## **6. Editing & transition instructions**
 
@@ -1046,7 +1137,15 @@ Map movement, gold line, location shifts.
 
 **T05 — Hard cut to black**
 
-Musical peak, anticipation, and title reveal.
+Musical peak and anticipation, including the cut after S12.
+
+**T06 — Direct cut**
+
+Join shots at the marked edit point without an overlap.
+
+**T07 — Custom transition**
+
+Record the specific effect, direction, and timing for the shot. The opening uses this for the S10 focus reveal and the fades to black.
 
 **Transition duration guidelines:**
 
@@ -1094,8 +1193,9 @@ flowchart TD
 | --- | --- |
 | `IntroComposition` | Master 133-second timeline |
 | `ActSequence` | Group scenes into narrative acts |
-| `ArchiveShot` | Still/video, crop, texture, movement |
-| `CinematicShot` | Stock footage treatment |
+| `ArchiveShot` | Type A still or video, source-respecting crop, texture, and movement |
+| `CinematicShot` | Type B contemporary footage treatment |
+| `ReconstructionShot` | Type D footage and its required on-screen disclosure, including when layered into a mixed shot |
 | `MapSequence` | Manhattan → Queens animation |
 | `TextReveal` | Names, dates, titles |
 | `GoldLineGraphic` | Recurring visual motif |
@@ -1104,9 +1204,9 @@ flowchart TD
 
 This is the component blueprint—not code production yet. Actual Remotion coding and scene animation are later workflow stages.
 
-## **8. Production 03 deliverables & boundaries**
+## **8. Deliverables & handoff**
 
-### **What Production 03 establishes**
+### **What Stage 06 establishes**
 
 - Every shot has a defined source type.
 - Every shot has a time window.
@@ -1117,52 +1217,173 @@ This is the component blueprint—not code production yet. Actual Remotion codin
 - Archival and illustrative footage are visually distinguishable.
 - The Remotion composition structure is planned.
 
+**Deliverable** — Shot List vX, with stable shot and library IDs, source-layer requirements, and the timing and approval dependencies identified above.
+
 ## **9. Review and approval**
 
-Before we proceed to **Production 04 - Asset & Source Register**, I'd like you to review the **Production 03**.
+**Stage 06 status:** Awaiting review and approval. Finalize the execution plan against the approved Stage 05 specification and hand off layer requirements to Stage 07. Keep the approved Stage 04 baseline unless it is explicitly reopened.
 
-**Production 03 status**:
+# **07 - Asset, Source & Rights Register**
 
-**Shot List **awaiting your review and approval
+Record what each asset depicts, how it supports the scene, where it came from, what it can establish, and which permissions apply. Use one record per asset and link it to the applicable shot and layer.
 
-# **04 - Asset & Source Register**
+| Field | Required information |
+| --- | --- |
+| Asset ID and shot ID(s) | Stable asset identifier and where it is used |
+| Description and media format | What the asset depicts and whether it is a photo, video, map, audio, or graphic |
+| Source category | A authentic historical, B contemporary or contextual real-world material, C original production graphics, or D reconstruction or generated imagery |
+| Origin and source reference | Creator or organization, source URL or archive reference |
+| Original date and retrieval date | Record the original date if known and the date acquired |
+| Historical verification | Verified subject, time, and place, what the asset supports, and any uncertainties |
+| Rights and credits | License, terms, restrictions, and required attribution |
+| Technical suitability | Resolution, aspect ratio, frame rate for video, and any quality constraints |
+| Intended use and treatment | Shot layer, crop, motion, color, and any compositing or conversion |
+| Disclosure | Required label and where it appears |
+| Status | Research, Candidate, Verified, Approved, or Rejected |
+| Local filename and notes | Actual file identifier and remaining gaps or limitations |
 
-Identify footage to source, original graphics to build, archival sources, rights considerations, and citations. Locate actual archival footage, photographs, stock clips, licenses, source URLs and evidence.
+Record separate category and asset IDs for the layers of a mixed shot. Apply the Stage 06 treatment and disclosure rules. Carry confirmed asset references and credit text into finishing and delivery.
 
-# **05 - Remotion Production Plan**
+**Deliverable and approval gate** — Register, verified media folder, licensing and credit records, rejection list, and asset gap list. Approve an asset only after verifying its origin, historical context, technical suitability, rights, and intended use.
 
-*Define composition, scene components, elements, props, typography, animation rules, audio layers, and timing for implementation. *Final component architecture, animation specifications, detailed props and scene logic.
+# **08 - Narration Recording & Audio Timing**
 
-## **Resources**
+1. Select and approve the narrator, Script Master version, and pronunciation notes before recording.
+2. Record consistent clean takes and room tone. Edit for clarity while preserving the approved meaning.
+3. Measure actual sentence and phrase boundaries. Mark breaths, pauses, emphasis, performance changes, and intentional silence.
+4. Build the exact voiceover (VO) timeline and reconcile it against the storyboard and shot windows. Log conflicts and reopen affected approvals as needed.
 
-npx create-video
+| Cue | Timing or action |
+| --- | --- |
+| VO-IN / VO-OUT | Measured beginning and end of a phrase or line |
+| PAUSE | Intentional delivery pause |
+| MUSIC-IN / MUSIC-OUT | Music start and end |
+| BUILD | Musical escalation |
+| HIT | Accent or impact |
+| AMBIENCE | Environmental sound |
+| SFX | Specific sound effect |
+| DUCK | Music reduction beneath narration |
+| SILENCE | Deliberate silence |
 
-[Starter Templates | Remotion](https://www.remotion.dev/templates)
+**Deliverable and approval gate** — Approved VO master, narration timing sheet, and audio cue sheet. Use the measured recording as the basis for the animatic.
 
-[Video matting | Remotion](https://www.remotion.dev/docs/video-matting-guide)
+# **09 - Audio-First Animatic / Leica Reel**
 
-[Remotion Elements | Remotion](https://www.remotion.dev/elements)
+1. Place the approved narration, including pauses and silence, on the master timeline.
+2. Add temporary music and sound accents. Place the storyboard frames or temporary visual assets at the shot boundaries.
+3. Use simple camera moves only where they affect the timing review. Add temporary versions of title, date, and location graphics.
+4. Review pacing, tension, breathing room, transitions, visual coverage, narration density, and any dead space. Resolve issues before detailed animation.
 
-[Effects | Remotion](https://www.remotion.dev/docs/effects)
+**Deliverable and approval gate** — Approved timecoded animatic with narration, provisional music and sound, and shot placements. Check that the narration flows naturally, images support the spoken content, shot lengths feel intentional, and the opening establishes the intended tone. Verify the major reveals and title and date timing against the VO, and reconcile total runtime before final motion.
 
-[Transitions | Remotion](https://www.remotion.dev/docs/transitioning)
+# **10 - Motion Design, Animation & Compositing**
 
-# **06 - Audio Spotting Sheet**
+## **Motion hierarchy**
 
-*Map narration, music, sound effects, accents, silence, and emotional emphasis to precise timestamps. *Exact VO alignment, music timing, SFX, accents, silence and revised cue timestamps.
+| Level | Use |
+| --- | --- |
+| 1 · Image motion | Framing, controlled push, drift, pan, tilt, and still-image movement |
+| 2 · 2.5D depth and compositing | Layer separation, masks, parallax, light, and atmosphere |
+| 3 · Motion graphics | Maps, dates, locations, timelines, typography, diagrams, and connectors |
+| 4 · Advanced scenes | Complex animation, reconstruction, scene-specific effects, or specialist compositing |
 
-# **07 - Animatic / Leica Reel**
+Choose the simplest motion treatment that meets the shot's narrative and visual requirements.
 
-*Assemble storyboard frames against the actual voiceover and audio, with timing, transitions, and temporary sound design. *Timed visual assembly against actual narration/audio.
+## **Reusable Remotion library**
 
-# **08 - Motion Design & Animation**
+Build and test recurring components with defined parameters and the series visual identity. Include titles and chapter cards, dates and locations, lower thirds, maps and routes, timelines and diagrams, the gold-line connector, image movement, parallax, transitions, disclosure labels, captions, and audio synchronization helpers.
 
-*Create the actual 2D/3D animation, kinetic typography, isometric renders, diagrams, and footage treatments. *Actual animated maps, graphics, kinetic typography, compositing and scene animation.
+Use blur, light, masks, depth, haze, lens treatment, glow, motion blur, grading, and source-appropriate film texture where they serve a particular shot. Test matting for layered compositions, foreground separation, map integration, or transitions. Review matte edges, artifacts, hardware compatibility, and render performance before committing.
 
-# **09 - Sound Design & Music**
+## **HyperFrames integration gate**
 
-*Build the cinematic soundscape, synchronize audio accents, refine music, and mix the narration. *Final soundscape, detailed sync, music arrangement and mix.
+Document the scene need and compare a prototype against the Remotion approach. Review visual quality and technical compatibility, render a test, and validate timing and frame alignment. Integrate approved output into the Remotion master and record the maintenance decision in Stage 05.
 
-# **10 - Final Edit & Mastering**
+**Deliverable and approval gate** — Approved scene assets, animations, graphics, composites, reusable components, and scene renders.
 
-*Assemble the finished sequence, polish transitions, check readability, mix audio, and export for YouTube. *Full assembly, polish, QC, export and YouTube master.
+# **11 - Sound Design, Music & Final Audio Mix**
+
+Build the soundtrack around intelligible narration. Use music for tension and release, ambience for place and continuity, effects for specific accents, and silence for contrast and emphasis.
+
+Plan the musical progression from the opening mood through transitions, escalation, reveals, pullback, silence, title impact, and the exit into the next chapter. Time music ducking to the recorded voice and its emphasis. Match ambience to the setting and keep sound effects from implying unsupported historical events. Keep major impacts selective and check dynamics, clarity, and continuity across shots.
+
+| Audio master target | Proposed baseline |
+| --- | --- |
+| Sample rate and bit depth | 48 kHz, 24-bit master |
+| Integrated loudness | Approximately −14 LUFS as a starting target |
+| True peak | −1 dBTP as a starting ceiling |
+| Playback review | Stereo speakers and headphones. Check balance, intelligibility, and dynamic range. |
+
+Approve audio targets in Stage 05 and verify them in Stage 13.
+
+**Deliverable and approval gate** — Final music arrangement, ambience, sound design, mix, audio master, and synchronization verification.
+
+# **12 - Final Edit, Integration & Finishing**
+
+1. Assemble approved scenes, narration, graphics, music, and effects in the Remotion master. Reconcile the sequence with the storyboard and animatic.
+2. Verify synchronization, shot and program durations, transitions, continuity, and matte edges.
+3. Match exposure, contrast, and color where appropriate. Preserve genuine archival characteristics and aspect ratio. Keep modern imagery identifiable and clearly disclose reconstruction. Apply the series palette to graphics and typography.
+4. Verify names, dates, locations, spelling, safe margins, and readability on TV and desktop. Check all disclosures and credits against Stage 07.
+5. Render and watch a complete review master, apply approved revisions, and render the integrated master for Stage 13.
+
+**Deliverable and approval gate** — Reviewed, integrated documentary master for quality control.
+
+# **13 - Quality Control, Mastering & Delivery**
+
+## **Documentary integrity**
+
+- [ ] Verify substantive historical claims against the fact ledger, including names, dates, locations, figures, and quotes.
+- [ ] Check causal language, attributed motivations, and the pairing of narration with visuals against the evidence.
+- [ ] Verify archival context, reconstruction disclosures, rights, licenses, and required credits.
+
+## **Visual and audio QC**
+
+- [ ] Watch the full rendered file. Check for missing frames, black flashes, unwanted gaps, corrupted footage, matte halos, and render artifacts.
+- [ ] Review camera motion, crops, aspect ratio, graphics, typography, map accuracy, color continuity, and source treatment.
+- [ ] Check narration intelligibility on speakers and headphones, music balance, effects and transition timing, and planned silence.
+- [ ] Check clipping, distortion, unintended gaps, loudness, true peak, and stereo compatibility.
+
+## **Technical QC**
+
+- [ ] Verify the rendered aspect ratio, resolution, approved frame rate, frame count or runtime, audio sample rate, and playback through the end.
+- [ ] Check synchronization and timing drift in the delivered file independently of the timeline preview.
+- [ ] Back up the verified master.
+
+**Delivery package** — Final YouTube master, project source, required media and asset references, approved narration master, licensed music and effects with credit records, final asset register, production version record, completed QC checklist, and backup.
+
+**Deliverable and approval gate** — Release-approved master and production archive after all applicable checks pass.
+
+# **Production-wide standards**
+
+## **Master project record and change control**
+
+Maintain one authoritative production record for narration and storyboard versions, master timecode, technical specifications, shot and asset IDs, graphic and movement IDs, transition IDs, source classification, approvals, and open decisions. Link the stage deliverables from that record.
+
+When a change affects a previously approved stage, identify affected stages and update their records together. A shot duration change may affect the storyboard, shot list, VO cues, animatic, music, transition, and master timeline. Record the revised version and approval before replacing the baseline.
+
+| Status | Meaning |
+| --- | --- |
+| PROPOSED | Under development or awaiting approval |
+| APPROVED v1.0 | Approved baseline |
+| REVISED v1.1 | Example of a targeted approved revision |
+| LOCKED | Approved baseline requiring reopening for changes |
+| IMPLEMENTED | Built into the production |
+| QC PASSED | Verified against the applicable acceptance criteria |
+
+Use each stage's deliverable and exit criteria to document approval. Keep design, approval, implementation, and verification states explicit.
+
+## **Dependencies and parallel work**
+
+Move from verified research and creative direction to the script, storyboard, technical specification, and shot list. Build the animatic after recording and timing VO. Begin final animation after animatic approval and asset clearance. Finish and check the rendered master before delivery.
+
+| Work that can overlap | Start when |
+| --- | --- |
+| Asset discovery | The storyboard is sufficiently stable |
+| Technical prototypes | The technical architecture is agreed |
+| Map design | Map requirements are known |
+| Music exploration | Creative direction is approved |
+| Narrator selection and recording preparation | The script is near-final |
+| Rights investigation | Candidate assets are identified |
+| Complex shot tests | The shot list identifies the need |
+
+Use the opening to test this framework. Record production findings, reusable components, and targeted improvements for future chapters.
