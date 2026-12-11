@@ -1,20 +1,12 @@
-# **THE MAKING OF A POWER **
+# **DONALD TRUMP: THE MAKING OF A POWER**
 
-## **BEFORE THE EMPIRE**
+Production Framework v2 governs the series from historical research through delivery of the finished YouTube episode.
 
-A DOCUMENTARY SERIES · CHAPTER OPENING
-
-INTRODUCTION / THE HOOK Nov 24, 2026\
-`YouTube` `Long Video` `TV` `Computer` `Mac` `Laptop` `Aspect Ratio` `16:9`\
-
-
-The goal is to establish a pipeline that can carry every future chapter from research to final master, with accuracy, cinematic quality, technical consistency, efficient revisions, and reliable quality control.
-
-Our previous approval gates should not prevent improvements. If an approved stage needs to change because a better production method is identified, we should reopen it, make the targeted correction, and reapprove it.
+**Current production stage — Stage 01, Historical Research & Fact Verification.** Define the historical boundaries and organizing principles before building the master timeline. Stage 01 research and its approval are pending. Generate downstream episode deliverables from the approved research as each stage is reached.
 
 ## **Documentary Editorial Identity, Audience Promise & Narrative Strategy**
 
-**Editorial addendum — PROPOSED.** The series identity is agreed. This addendum documents how to apply it across the approved 13-stage production baseline. [December 10 editorial handoff](Chat_dec_10_26_11am.md)
+**Governing editorial standard.** The agreed series identity, audience promise, and narrative strategy apply across all 13 stages. [December 11 production handoff](Chat_dec_11_26_1am.md)
 
 ### **Editorial identity and audience promise**
 
@@ -135,36 +127,52 @@ Reconsider sequences with no clear contribution, including repeated exposition, 
 
 **13** — Quality Control, Mastering & Delivery
 
-**Framework v2 status — APPROVED BASELINE.** As recorded in the December 10 handoff, the 13-stage workflow is approved and locked. The opening is the pilot for the chapter-to-master workflow. Existing creative and storyboard approvals govern the current opening. Technical decisions and stage deliverables receive their own approvals. The editorial identity is agreed and the editorial addendum is proposed.
+**Framework v2 status — APPROVED AND LOCKED.** The 13-stage pipeline is the governing baseline. Research, creative decisions, technical decisions, and episode deliverables receive their own approvals as the work reaches each stage.
+
+## **Production operating procedure**
+
+1. **Stage introduction.** State the purpose, scope, and required inputs.
+2. **Work in manageable sections.** Complete one deliverable or group of related decisions at a time.
+3. **Review.** Check the work against Framework v2 and the stage's exit criteria.
+4. **Corrections.** Make targeted changes based on the review.
+5. **Approval.** Obtain explicit user approval of the completed stage.
+6. **Handoff.** Record the approved deliverables and dependencies before proceeding.
+
+Keep proposed, approved, implemented, and QC-verified work distinct in the production record.
 
 # **01 - Historical Research & Fact Verification**
 
-Documentary storytelling should not be dependent on finding facts that conveniently fit a narrative we've already written.
+Investigate the historical record and let the evidence guide the story.
 
-## **1. Requirements:**
+## **Historical scope and organization**
 
-- Establish a chronology of verified events.
-- Maintain a claim-by-claim fact ledger.
-- Track source credibility, conflicting accounts, disputed claims and uncertainty.
-- Separate established facts, interpretation, allegations, and disputed historical claims.
+- **Starting point:** June 14, 1946, Donald Trump's birth.
+- **End point:** The present, with an explicit cutoff date recorded for each research release.
+- **Coverage:** Personal background, family, education, business, finances, public image, media, controversies, political career, presidencies, and subsequent developments.
+- **Organization:** Build a chronological master timeline with parallel thematic research tracks. Set the boundaries and organizing principles before populating the timeline.
+- **Episode scope:** Each episode will define its own historical period and question within the series-wide research.
+
+## **1. Requirements**
+
+- Prioritize primary documents and credible contemporary reporting. Corroborate consequential claims and record conflicting accounts where relevant.
+- Build the verified chronology and thematic research tracks. Identify underexplored connections, evidence gaps, and competing accounts.
+- Maintain a claim-by-claim fact ledger. Distinguish established facts, allegations, interpretations, disputed claims, and uncertainty.
 - Track names, dates, locations, financial figures, institutions, and quotations.
-- Record citations and source locations for claims that will appear in narration, titles, maps, and graphics.
-- Identify available archival evidence and major visual opportunities.
-- Maintain a research gap list for unresolved claims.
+- Record citations and exact source locations for claims that may appear in narration, titles, maps, or graphics.
+- Identify available archival evidence and visual opportunities.
+- Maintain a register of unresolved questions, source limitations, and research gaps.
 
-## **2. Deliverable:**&#32;
+## **2. Deliverables**
 
-Historical Research & Fact Ledger, source bibliography, unresolved questions register.
+Documented scope and release cutoff, chronological master timeline, thematic research tracks, historical research and fact ledger, source bibliography, and unresolved questions register.
 
-## **3. Approval gate:**&#32;
+## **3. Approval gate**
 
-No script claim that materially affects the historical narrative should proceed without an appropriate source or an explicitly qualified status.
+Confirm that consequential claims are corroborated or explicitly qualified, and that competing accounts and outstanding gaps are recorded. Obtain explicit Stage 01 approval and record the research handoff before developing Stage 02 episode materials.
 
 # **02 - Narrative & Creative Direction**
 
 *Establish the story, emotional arc, visual language, pacing, and audience experience. Stage 03 owns the spoken-word script.*
-
-`16:9` `Widescreen`` ``Documentary` `Cinematic`
 
 This stage governs the creative and editorial direction for each episode. Stage 05 owns the technical production specification.
 
@@ -219,236 +227,7 @@ Establish reusable:
 
 Series Documentary Editorial Proposition and audience promise, creative direction, editorial principles, visual identity specifications, and chapter-specific identity, mood, and approach.
 
-## **1. Creative direction**
-
-**Central creative idea: The world knew the name. But before the name became a symbol of power, there was a family, a fortune, and a young man with ambitions of his own.**
-
-We will not open with a conventional chronological biography.
-
-Instead, we'll begin with the contrast between the towering Manhattan skyline and the residential neighborhoods of Queens. We'll introduce the idea of power, wealth, inheritance, ambition, and transformation before taking the viewer back to 1946.
-
-The opening should make the audience curious about one central question:
-
-*How did a boy born into an established real estate family begin a journey that would eventually take him to the highest office in America?*
-
-The opening introduces the series question, **How was the power built?**, through the contrast between Manhattan and Queens. It makes a promise to investigate how the rise became possible. It leaves the detailed story of his childhood for Chapter 01.
-
-### **Creative specifications**
-
-| Element | Direction |
-| --- | --- |
-| Genre | Historical documentary / biography |
-| Tone | Investigative, cinematic, restrained |
-| Emotional arc | Intrigue → curiosity → anticipation |
-| Visual identity | Dark, archival, sophisticated |
-| Narration | Deep, measured, authoritative |
-| Music | Orchestral tension, atmospheric |
-| Pacing | Slow opening, gradual acceleration |
-| Audience | General documentary audience |
-| Initial concept duration | 90 seconds. See the approved opening range below. |
-| Resolution | 3840 × 2160 preferred |
-| Aspect ratio | 16:9 |
-
-## **2. The emotional architecture**
-
-The opening has five movements. The timecodes below describe the initial creative concept. Stage 04 holds the approved storyboard timecodes.
-
-**ACT I — THE IMAGE OF POWER**
-
-00:00–00:15
-
-Establish the world of wealth, skyscrapers, influence, and ambition. The audience sees the destination before learning about the beginning.
-
-**ACT II — THE CONTRAST**
-
-00:15–00:32
-
-Move away from Manhattan into postwar Queens. Introduce the family, the father, and the foundations of the family's wealth.
-
-**ACT III — THE INHERITANCE**
-
-00:32–00:52
-
-Introduce Fred Trump and the residential real estate empire that existed before Donald's ambitions emerged.
-
-**ACT IV — THE AMBITION**
-
-00:52–01:12
-
-Introduce the young Donald Trump and the distinction between inheriting an established business and seeking to build a public identity.
-
-**ACT V — THE BEGINNING**
-
-01:12–01:30
-
-Reveal the starting point of the actual biography. Return to June 14, 1946, and lead into Chapter 1.
-
-## **3. Music and sound identity**
-
-The soundtrack should develop with the introduction. These cues reflect the original concept timing. Stage 08 will retime them against the recorded narration.
-
-| Time | Audio direction |
-| --- | --- |
-| 00:00 | Deep cinematic atmospheric drone |
-| 00:05 | Subtle low-frequency impact |
-| 00:15 | Restrained piano notes enter |
-| 00:25 | Soft orchestral strings |
-| 00:32 | Subtle mechanical city ambience |
-| 00:45 | Low percussion begins |
-| 00:55 | Music gradually builds |
-| 01:12 | Deep cinematic accent |
-| 01:20 | Music pulls back |
-| 01:25 | Brief silence before date reveal |
-| 01:30 | Main title impact and musical resolution |
-
-**Sound identity:** A combination of investigative documentary atmosphere, restrained orchestral composition, subtle industrial textures, and cinematic percussion.
-
-No recognizable commercial music is required. We can build an original soundtrack or use properly licensed music.
-
-## **4. Visual language and graphic identity**
-
-### **Visual references**
-
-**Urban atmosphere**
-
-Archival city imagery, controlled contrast, film grain.
-
-**Historical setting**
-
-Authentic period photographs and subtle camera movement.
-
-**Historical personalities**
-
-Archival portraits, restrained framing, contextual labels.
-
-**Graphic identity**
-
-Sophisticated typography, gold accents, restrained animation.
-
-### **Proposed typography and colors**
-
-```markdown
-### **Proposed typography and colors**
-
-**Primary typography**
-
-# **THE MAKING OF A POWER**
-
-Bold uppercase sans-serif · Cinematic title treatment
-
-**Secondary typography**
-
-## ***Before the empire, there was a beginning.***
-
-Elegant serif · Editorial supporting text
-
-**Color palette**
-
-Midnight #10151E
-
-Slate #263445
-
-Antique gold #B99B67
-
-Ivory #D7D2C7
-
-White #FFFFFF
-```
-
-&#91;image: \*\*Primary typography\*\* # \*\*THE MAKING OF A POWER\*\* Bold uppercase sans-serif · Cinematic title treatment \*\*Secondary typography\*\* ## \*\*\*Before the empire, there was a beginning.\*\*\* Elegant serif · Editorial supporting text \*\*Color palette\*\* Midnight Slate Antique gold Ivory White\]
-
-```mermaid
-flowchart LR
-    A["Midnight<br/>#10151E"] --- B["Slate<br/>#263445"] --- C["Antique gold<br/>#B99B67"] --- D["Ivory<br/>#D7D2C7"] --- E["White<br/>#FFFFFF"]
-
-    style A fill:#10151E,color:#FFFFFF,stroke:#000000,stroke-width:1px
-    style B fill:#263445,color:#FFFFFF,stroke:#000000,stroke-width:1px
-    style C fill:#B99B67,color:#10151E,stroke:#000000,stroke-width:1px
-    style D fill:#D7D2C7,color:#10151E,stroke:#000000,stroke-width:1px
-    style E fill:#FFFFFF,color:#10151E,stroke:#CCCCCC,stroke-width:1px
-    linkStyle default stroke-width:0px
-```
-
-## **5. Audience experience and creative rules**
-
-The opening must achieve three things:
-
-1. Make the audience curious enough to continue watching.
-2. Establish that this is a researched historical documentary, not a political advertisement.
-3. Create a recognizable visual and audio identity that carries through every chapter.
-
-A key historical distinction will remain throughout: Donald Trump entered an established family real estate business. We should accurately represent the financial advantages he inherited, his father's accomplishments, and Donald's subsequent independent ambitions.
-
-We will not invent private conversations, thoughts, or events and present them as historical fact. Any dramatized reconstruction will be clearly distinguished from archival evidence.
-
-## **6. Review and approval**
-
-This review records the original creative decisions. Stage 04 contains the approved storyboard.
-
-### **Introduction — Creative approval**
-
-**1. Overall documentary style**
-
-- [x] Cinematic historical documentary (proposed)
-- [ ] Investigative journalism / exposé
-- [ ] Dramatic biographical storytelling
-- [ ] Premium streaming documentary
-
-**2. Introduction duration**
-
-- [ ] 60 seconds — fast, powerful hook
-- [x] 90–100+ seconds — proposed
-- [ ] 2 minutes — more atmospheric and detailed
-
-**3. Voiceover**
-
-- [x] Deep, authoritative male narrator
-
-* [ ] Neutral, investigative narrator
-* [ ] Dramatic cinematic narrator
-* [ ] Deep, authoritative female narrator
-
-**4. Your decision**
-
-- [x] Approve — proceed to Stage 04 (Storyboard)
-- [ ] Revise — I want to make changes
-- [ ] Rewrite — take a different creative direction
-
-**5. Production status**
-
-**Stage 02 · Narrative & Creative Direction**
-
-APPROVED — LOCKED
-
-The creative direction is **locked for the Introduction (Hook)** with the following specifications.
-
-**Creative style**
-
-Cinematic
-
-**Duration**
-
-125–133 seconds
-
-**Voiceover**
-
-Deep, authoritative voice
-
-**Aspect ratio**
-
-16:9 — YouTube
-
-**Resolution target**
-
-4K UHD — 3840 × 2160
-
-### **Locked creative direction**
-
-- **Atmosphere:** Dark, sophisticated, cinematic, historical.
-- **Narrative tone:** Controlled, investigative, confident, intriguing.
-- **Visual language:** New York skyline, Queens archival imagery, real estate, family legacy, period photographs, cinematic transitions, restrained typography.
-- **Music:** Atmospheric orchestral tension with a gradual build.
-- **Narrative objective:** Introduce Donald Trump through the world and family that preceded his public persona, ending with the beginning of his story in Queens.
+**Approval and handoff** — Approve the episode's creative direction against the Stage 01 findings and the governing editorial proposition. Record the episode's period, question, audience promise, and visual approach for Stage 03.
 
 # **03 - Script & Narration Development**
 
@@ -482,96 +261,7 @@ Adapt the order and emphasis to the history. Give the episode a complete conclus
 - Script Master vX — the authoritative approved narration version. Every subsequent production stage must use this version unless an approved revision is issued.
 - Episode Narrative Retention Blueprint — required before storyboard approval.
 
-## **1. Complete spoken-word narration**
-
-The narration draft originally estimated 90–100 seconds. The approved storyboard runs 02:13. Stage 08 will measure the actual narration and reconcile it with the storyboard.
-
-**Script Master version and release status:** Assign a version and record explicit script approval and claim-ledger references before recording. The text below is the narration baseline used in the approved storyboard.
-
-```markdown
-# THE MAKING OF A POWER
-## INTRODUCTION — BEFORE THE EMPIRE
-
-**[OPENING — LOW, CONTROLLED, DELIBERATE]**
-
-Power has an address.
-
-Sometimes, it rises above the streets in steel and glass.
-
-Sometimes, it is built quietly, behind closed doors, through money, property, influence, and generations of ambition.
-
-And sometimes, its story begins long before the world is paying attention.
-
-**[PAUSE]**
-
-New York.
-
-A city where fortunes are made, empires rise, and ambition is measured against the skyline.
-
-But before the towers, before the headlines, before the name became a global brand, there was Queens.
-
-And there was a family.
-
-**[TRANSITION — MORE INTIMATE, MEASURED]**
-
-At the center of that family was Fred Trump, a real estate developer who had already established a successful business constructing and managing residential properties across New York.
-
-His business would provide his family with wealth, opportunity, and a foundation that few could claim.
-
-But one of his children would eventually seek something beyond the world his father had built.
-
-**[PAUSE — MUSIC BEGINS TO BUILD]**
-
-His name was Donald John Trump.
-
-Born into an established real estate family, he would grow up surrounded by money, competition, business, and expectations.
-
-His journey would take him from Queens to Manhattan, from residential properties to ambitious commercial developments.
-
-And eventually, far beyond the world of real estate.
-
-**[FINAL BUILD — LOWER, MORE DRAMATIC]**
-
-But to understand the man, we must first understand the world that produced him.
-
-Not the billionaire.
-
-Not the television personality.
-
-Not the politician.
-
-The boy.
-
-**[SILENCE — 1 SECOND]**
-
-June 14, 1946.
-
-Queens, New York.
-
-This is where the story begins.
-
-**[TITLE REVEAL]**
-
-DONALD TRUMP
-
-THE MAKING OF A POWER.
-```
-
-## **2. Narration and performance direction**
-
-The voice should sound like a serious historical documentary narrator, not a promotional trailer announcer.
-
-| Voice characteristic | Direction |
-| --- | --- |
-| Pitch | Medium-low to low |
-| Delivery | Controlled, confident |
-| Speed | Approximately 125–140 words/minute |
-| Articulation | Clear, deliberate |
-| Emotion | Restrained intrigue |
-| Pauses | Intentional, especially before reveals |
-| Emphasis | Power, Queens, Fred Trump, Donald Trump, 1946 |
-
-**Important:** Avoid overdramatic shouting, excessive vocal processing, and artificial trailer-style delivery. The authority should come from the writing and the performance.
+**Approval and handoff** — Approve the Script Master version and claim-ledger references. Hand off the script, performance notes, and Narrative Retention Blueprint to Stage 04.
 
 # **04 - Storyboard**
 
@@ -594,277 +284,9 @@ This allows the storyboard to remain a visual blueprint while giving the technic
 
 **Do not use the storyboard to finalize actual asset sourcing.** That belongs in the Asset & Source Register.
 
-The storyboard translates the approved narration into a visual sequence. Every shot is designed to build atmosphere, tell the story visually, and create a smooth transition from the New York skyline to Queens, the Trump family, and ultimately Donald Trump's introduction.
+## **Review and approval**
 
-**Visual approach:** premium historical documentary, dark cinematic grading, slow camera movement, subtle film grain, archival textures, dramatic lighting, restrained gold typography, and carefully timed reveals.
-
-## **1. Storyboard overview**
-
-**ACT I — THE IMAGE OF POWER**
-
-00:00–00:17 · Manhattan · Scale · Mystery
-
-**ACT II — THE CONTRAST**
-
-00:17–00:46 · Manhattan to Queens · Contrast
-
-**ACT III — THE INHERITANCE**
-
-00:46–01:08 · Fred Trump · Wealth · Legacy
-
-**ACT IV — THE AMBITION**
-
-01:08–01:42 · Donald · Ambition · Identity
-
-**ACT V — THE BEGINNING**
-
-01:42–02:13 · Date reveal · Series title
-
-## **2. Shot-by-shot storyboard**
-
-### **ACT I — THE IMAGE OF POWER**
-
-00:00–00:17 · 17 seconds
-
-**Frame 01 — Power has an address**
-
-00:00–00:04 · 4 sec
-
-- **Purpose and source intent:** Establish the scale and mystery of power. Contemporary Manhattan footage sets the atmosphere.
-- **Visual:** Black screen. A faint city rumble begins. Manhattan emerges through darkness.
-- **Camera:** Slow aerial push forward toward the skyline.
-- **Lighting:** Deep blue-black shadows, isolated building lights.
-- **Narration:** *“Power has an address.”*
-- **Sound:** Low atmospheric drone; subtle distant city ambience.
-- **Transition:** Fade from black.
-
-**Frame 02 — Steel and glass**
-
-00:04–00:09 · 5 sec
-
-- **Purpose and source intent:** Turn the skyline into an architectural image of power. Use contemporary architecture footage.
-- **Visual:** Low-angle view of skyscrapers towering overhead.
-- **Camera:** Slow vertical tilt upward.
-- **Narration:** *“Sometimes, it rises above the streets in steel and glass.”*
-- **Sound:** Deep cinematic impact at the reveal, then sustained ambience.
-- **Transition:** Match cut from the vertical building lines into the next architectural shot.
-
-**Frame 03 — Behind closed doors**
-
-00:09–00:17 · 8 sec
-
-- **Purpose and source intent:** Suggest wealth and influence through contemporary office imagery used symbolically.
-- **Visual:** Office windows, city lights, silhouettes, close-up of architectural details.
-- **Camera:** Slow lateral movement; selective focus.
-- **Narration:** *“Sometimes, it is built quietly, behind closed doors, through money, property, influence, and generations of ambition.”*
-- **Sound:** Subtle piano enters.
-- **Transition:** Lights dissolve into historic Manhattan street footage.
-
-### **ACT II — THE CONTRAST**
-
-00:17–00:46 · 29 seconds
-
-**Frame 04 — New York**
-
-00:17–00:25 · 8 sec
-
-- **Purpose and source intent:** Shift from the metaphor to a historical city setting. Use verified period Manhattan imagery with a restrained push or parallax.
-- **Visual:** Historic Manhattan street footage or archival photograph; cars, pedestrians, city movement.
-- **Camera:** Slow push-in on archival image with subtle parallax.
-- **Narration:** *“And sometimes, its story begins long before the world is paying attention.”*
-- **Pause:** After “attention,” the picture holds almost still for the script's 2-second pause (about 00:23–00:25). A film dissolve then carries it into Frame 05 as the narrator says “New York.”
-- **Sound:** Soft piano note with distant traffic.
-- **Transition:** Film dissolve.
-
-**Frame 05 — The city of ambition**
-
-00:25–00:34 · 9 sec
-
-- **Purpose and source intent:** Present New York across eras. Layer the period skyline, any modern insert, and the original location label with their identities intact.
-- **Visual:** Manhattan skyline, old footage transitioning into modern skyline.
-- **Camera:** Slow aerial drift.
-- **Narration:** *“New York. A city where fortunes are made, empires rise, and ambition is measured against the skyline.”*
-- **On-screen text:** `NEW YORK`, timed to the spoken “New York.” It appears at about 00:25 and fades out by about 00:29, before the map arrives.
-- **Sound:** Strings gradually swell.
-- **Transition:** Skyline fades while the map of New York appears.
-
-**Frame 06 — Manhattan to Queens**
-
-00:34–00:46 · 12 sec
-
-- **Purpose and source intent:** Make the change in geography legible. Use an original borough map and a verified period Queens image.
-- **Visual:** Animated map moves from Manhattan eastward to Queens; dissolve to residential houses.
-- **Camera:** Smooth digital map zoom.
-- **Narration:** *“But before the towers, before the headlines, before the name became a global brand, there was Queens. And there was a family.”*
-- **On-screen text:** `QUEENS, NEW YORK`
-- **Sound:** Music briefly pulls back; distant neighborhood ambience.
-- **Transition:** Map dissolves into a vintage photograph.
-
-### **ACT III — THE INHERITANCE**
-
-00:46–01:08 · 22 seconds
-
-**Frame 07 — Fred Trump**
-
-00:46–00:51 · 5 sec
-
-- **Purpose and source intent:** Identify the person who built the family business. Use a verified archival portrait with its date and context recorded.
-- **Visual:** Archival portrait of Fred Trump, then a subtle slow zoom.
-- **Camera:** Slow push toward portrait.
-- **Narration:** *“At the center of that family was Fred Trump…”*
-- **On-screen text:** `FRED TRUMP`
-- **Sound:** Low bass pulse enters.
-- **Transition:** Portrait dissolves into residential buildings.
-
-**Frame 08 — The real estate foundation**
-
-00:51–01:00 · 9 sec
-
-- **Purpose and source intent:** Show the residential scale of the business. Use verified period building or construction imagery, with borough identifiers tied to the source.
-- **Visual:** Archival residential buildings, construction, property, streets of Brooklyn and Queens.
-- **Camera:** Layered parallax across archival stills and footage.
-- **Narration:** *“…a real estate developer who had already established a successful business constructing and managing residential properties across New York.”*
-- **Graphic:** Subtle location labels; borough outlines.
-- **Sound:** Light construction ambience layered beneath music.
-- **Transition:** Building facade match-cut.
-
-**Frame 09 — Wealth and inheritance**
-
-01:00–01:08 · 8 sec
-
-- **Purpose and source intent:** Connect the residential portfolio to the idea of inheritance. Separate archival or contextual images from the original gold-line graphic.
-- **Visual:** Rows of apartment buildings → architectural blueprint → family photo texture.
-- **Camera:** Slow zoom out.
-- **Narration:** *“His business would provide his family with wealth, opportunity, and a foundation that few could claim.”*
-- **Graphic:** Thin gold lines briefly connect buildings, symbolizing the business network.
-- **Sound:** Strings begin rising.
-- **Transition:** Gold line extends across screen and becomes a visual leading line into the next act.
-
-### **ACT IV — THE AMBITION**
-
-01:08–01:42 · 34 seconds
-
-**Frame 10 — Beyond the father's world**
-
-01:08–01:18 · 10 sec
-
-- **Purpose and source intent:** Move the emphasis from the family business to the son. Use a verified, age-appropriate photograph and a gradual reveal from shadow.
-- **Visual:** Family/business imagery recedes. A young Donald photograph slowly emerges.
-- **Camera:** Slow reveal from darkness.
-- **Narration:** *“But one of his children would eventually seek something beyond the world his father had built.”*
-- **Sound:** Music shifts from restrained to more assertive.
-- **Transition:** Focus pull into portrait.
-
-**Frame 11 — Donald John Trump**
-
-01:18–01:30 · 12 sec
-
-- **Purpose and source intent:** Name and establish the young Donald. Use age-appropriate archival imagery and an original name label.
-- **Visual:** Young Donald archival photo; alternate between photo and period environment.
-- **Camera:** Slow push-in, slight film movement.
-- **Narration:** *“His name was Donald John Trump. Born into an established real estate family, he would grow up surrounded by money, competition, business, and expectations.”*
-- **On-screen text:** `DONALD JOHN TRUMP`
-- **Sound:** Deep subtle percussion enters.
-- **Transition:** Photo fades into a moving city shot.
-
-**Frame 12 — The road ahead**
-
-01:30–01:42 · 12 sec
-
-- **Purpose and source intent:** Foreshadow the move from Queens residential property to Manhattan commercial development. Keep the period-to-modern progression legible.
-- **Visual:** Queens buildings transition toward Manhattan towers; archival-to-modern progression.
-- **Camera:** Forward motion, accelerating slightly.
-- **Narration:** *“His journey would take him from Queens to Manhattan, from residential properties to ambitious commercial developments. And eventually, far beyond the world of real estate.”*
-- **Sound:** Orchestral build with rhythmic pulses.
-- **Transition:** Abrupt cut to black on musical peak.
-
-### **ACT V — THE BEGINNING**
-
-01:42–02:13 · 31 seconds
-
-**Frame 13 — Strip away the persona**
-
-01:42–01:49 · 7 sec
-
-- **Purpose and source intent:** Return to the historical setting before the birth reveal. Use verified period Queens imagery.
-- **Visual:** Black screen → faint grain → one dim light → Queens archival street.
-- **Camera:** Slow push toward the street.
-- **Narration:** *“But to understand the man, we must first understand the world that produced him.”*
-- **Sound:** Music drops away to a low drone.
-- **Transition:** Slow dissolve.
-
-**Frame 14 — The boy**
-
-01:49–01:58 · 9 sec
-
-- **Purpose and source intent:** Narrow the focus to childhood. Any symbolic sidewalk or silhouette needs a clear source treatment and must never identify a stand-in as Donald.
-- **Visual:** Residential street, a child-sized silhouette or empty sidewalk, archival family-era imagery.
-- **Camera:** Slow and almost motionless.
-- **Narration:** *“Not the billionaire. Not the television personality. Not the politician. The boy.”*
-- **Sound:** Sparse piano; near-silence between phrases.
-- **Transition:** Fade to black.
-
-**Frame 15 — The date**
-
-01:58–02:05 · 7 sec
-
-- **Purpose and source intent:** Reveal the story's starting date and place with original typography aligned to the timed narration.
-- **Visual:** Date appears in Ivory type.
-- **Text animation:** Two lines build in sequence, then hold until the dissolve into the title. Each fades up slowly and settles with a barely perceptible drift; no bounce, glow, or flicker.
-  - `JUNE 14, 1946`: fades in as the narrator says the date (about 01:58). Ivory, bold uppercase sans-serif.
-  - `QUEENS, NEW YORK`: fades in beneath it as the narrator says the place (about 02:00). Ivory, elegant serif, smaller.
-
-* **Narration:** *“June 14, 1946. Queens, New York. This is where the story begins.”*
-* **Sound:** Single low cinematic impact; reverberation.
-* **Transition:** Date dissolves into the title.
-
-**Frame 16 — Series title reveal**
-
-02:05–02:13 · 8 sec
-
-- **Purpose and source intent:** Close the opening and lead into Chapter 01. Use an original title composition with the approved two-stage reveal.
-- **Visual:** Dark background, subtle grain, thin gold line.
-- **Animation:** Title builds in two stages.
-  - **Stage 1 (02:05–02:08):** `DONALD TRUMP` fades up alone in Ivory while the thin Antique gold line draws outward from the center.
-  - **Stage 2 (02:08–02:11):** `THE MAKING OF A POWER` builds in beneath the line in bold uppercase Antique gold type, then the subtitle fades in below it in Ivory serif. The finished card holds until the fade to black.
-- **On-screen text:**
-
-```markdown
-DONALD TRUMP
-
-# **THE MAKING OF A POWER**
-
-A DOCUMENTARY SERIES · CHAPTER OPENING
-```
-
-- **Sound:** Final orchestral impact followed by a controlled decay.
-- **End:** Fade to black, leading into Chapter 01.
-
-## **3. Visual continuity & transition rules**
-
-| Element | Direction |
-| --- | --- |
-| Color | Midnight, Slate, Antique gold, Ivory, White |
-| Film texture | Fine grain, subtle dust, light archival imperfections |
-| Camera motion | Slow pushes, pans, aerial drift, restrained parallax |
-| Transitions | Dissolves, match cuts, map transitions, selective hard cuts |
-| Typography | Bold uppercase titles, elegant serif supporting text |
-| Motion | Smooth, controlled, never flashy or distracting |
-| Historical footage | Period-correct imagery, clearly sourced |
-| Modern footage | Used strategically for contrast and symbolic context |
-
-## **4. Storyboard review notes**
-
-Items to verify during production
-
-- **Historical accuracy:** Archival images must be verified for the correct year, location, and subject before they are used.
-- **Young Donald imagery:** Avoid using photographs of him from the wrong age or period.
-- **Queens:** The neighborhood visuals should feel authentic to postwar Queens, not generic modern suburban footage.
-- **Fred Trump:** His business imagery must reflect residential real estate rather than later Manhattan skyscraper development.
-- **Map animation:** Manhattan-to-Queens movement must be geographically accurate.
-- **Title reveal:** Keep the final title elegant, restrained, and memorable; avoid excessive effects.
-
-## **5. Review and approval**
+Check the frame order, visual continuity, transition intentions, timing, historical context, and any maps, labels, or disclosures against the approved research and script.
 
 ### **Audience Value & Payoff Review**
 
@@ -883,9 +305,7 @@ Record the answers and required revisions with the storyboard approval. Revisit 
 | What is the payoff? | A conclusion that delivers the opening's promise of new understanding |
 | Why watch the next chapter? | A question that arises naturally from the conclusion and matters to the wider series |
 
-### **Stage 04 status**
-
-APPROVED — LOCKED for the opening's frame order, visuals, title reveal, and 02:13 picture timing. The production-awareness notes annotate that baseline. Reopen and reapprove any proposed change to it. Stage 05 precedes final approval of Stage 06.
+**Deliverables and handoff** — Approved storyboard with frame order, visual intentions, provisional timing, transition intentions, and the completed Audience Value & Payoff Review. Carry the storyboard's requirements into the technical specification and shot list.
 
 # **05 - Technical Architecture & Production Specification**
 
@@ -893,17 +313,7 @@ Set the technical baseline before finalizing the shot list and asset acquisition
 
 ## **Master production standards**
 
-These are proposals for formal approval. The storyboard's approved picture timing remains the 02:13 reference while the frame rate and frame boundaries are evaluated.
-
-| Specification | Proposed baseline |
-| --- | --- |
-| Platform and aspect ratio | YouTube, 16:9 |
-| Master resolution | 3840 × 2160 UHD |
-| Frame rate | 23.976 fps (24000/1001). Confirm the render and delivery path before approval. |
-| Audio production and master | 48 kHz, 24-bit |
-| Master environment | Remotion with React and TypeScript |
-| Timeline | Frame-accurate composition with approved source and VO timing |
-| Color and finishing | Controlled, consistent finishing that preserves source identity |
+Use the approved storyboard and production requirements to specify the YouTube master. Record the approved aspect ratio, resolution, frame rate, timeline and timecode model, audio sample rate and bit depth, loudness and true-peak targets, color and finishing approach, and export settings. Verify timing and source compatibility before approval.
 
 ## **Project architecture**
 
@@ -925,13 +335,7 @@ These are proposals for formal approval. The storyboard's approved picture timin
 
 ## **Technical decision register**
 
-| Decision | Method or tool | Reason | Limitations or verification needed | Status | Affected stages |
-| --- | --- | --- | --- | --- | --- |
-| Master frame rate | 23.976 fps (24000/1001) | Proposed cinematic cadence | Verify frame alignment, source conversion, and export through the selected pipeline. | Proposed | 05–13 |
-| Master environment | Remotion with React and TypeScript | Reusable, frame-based documentary composition | Verify representative shots, preview behavior, and full render. | Proposed | 05–13 |
-| Specialist scene tool | HyperFrames output integrated into Remotion | Optional scene-specific production benefit | Prototype and verify visual quality, timing, compatibility, and maintenance cost. | Proposed | 05, 10, 12 |
-
-Record new decisions as Proposed, Approved, or Rejected, with their rationale, limitations, and affected stages.
+For each decision, record the method or tool, rationale, limitations and verification required, status, and affected stages. Track decisions as Proposed, Approved, or Rejected.
 
 **Deliverable and approval gate** — Approve the master technical specification, project architecture, component plan, rendering standards, and decision register before approving the Stage 06 execution plan.
 
@@ -943,210 +347,13 @@ Record new decisions as Proposed, Approved, or Rejected, with their rationale, l
 
 This stage is the bridge between the storyboard and actual production. We are no longer deciding what the audience sees—we are specifying exactly **what needs to be obtained or created, how it will be shot or built, how it moves, and how it connects to narration**.
 
-## **1. Production specifications**
+## **Shot specification**
 
-| Specification | Opening baseline or decision status |
-| --- | --- |
-| Platform | YouTube |
-| Canvas | 16:9 |
-| Resolution | 3840 × 2160 (4K master) |
-| Frame rate | 23.976 fps (24000/1001) proposed in Stage 05. Frame boundaries remain pending approval. |
-| Total duration | 02:13 (133 sec) |
-| Visual style | Premium cinematic historical documentary |
-| Voiceover | Deep, authoritative, measured |
-| Narration | Stage 03 narration baseline. Actual VO timing and cue approval belong to Stage 08. |
-| Storyboard | Approved Stage 04 frame order, visuals, and 02:13 picture timing |
-| Color identity | Midnight, Slate, Antique Gold, Ivory, White |
-| Editing approach | Slow cinematic movement, restrained transitions |
-| Archive treatment | Distinguishable from illustrative/reconstructed visuals |
+Use the approved Stage 03 script, Stage 04 storyboard, and Stage 05 technical specification. Record the shot ID, time window, frame boundaries, corresponding narration, narrative purpose, visual plan, and asset or creation requirements. Identify sources by layer, along with motion, graphics, compositing, transitions, and any required disclosure. Timing cues remain provisional until Stage 08.
 
-## **2. Master shot list — all 16 frames**
+Shot windows include their start and exclude their end. Place transition overlaps around edit points within the approved runtime. Use stable shot, graphic, movement, and transition IDs. Carry layer-level asset requirements to Stage 07 and reconcile narration timing in Stage 08.
 
-Each entry identifies the shot window, corresponding script passage, purpose and visual, source layers, acquisition or creation needs, camera and motion, graphics, transition, and audio cues. Record shot-specific compositing, disclosure, and technical exceptions where they apply. Each shot's incoming transition follows the preceding shot's outgoing transition. Shot-specific graphics, compositing, and disclosure are required where the entry calls them out.
-
-Shot windows include their start and exclude their end. Transition overlaps are placed around those edit points within the approved runtime. For handoff, attach approved frame boundaries and transition lengths after Stage 05, layer-level asset IDs and disclosure status from Stage 07, and exact VO and cue positions from Stage 08. Audio cues below are provisional until the narration is recorded and timed.
-
-### **ACT I — IMAGE OF POWER**
-
-00:00–00:17
-
-**S01 · Power has an address**
-
-00:00–00:04 · 4s
-
-- **Narration:** “Power has an address.”
-- **Visual and purpose:** Establish the scale and mystery of power as Manhattan emerges from black.
-- **Source layers:** B — Licensed contemporary Manhattan aerial.
-- **Execution and transition:** M01 slow push-in. Atmospheric haze and a subtle vignette, subject to the source. T01 fades from black. T06 cuts to S02.
-- **Provisional audio:** Drone and city ambience.
-
-**S02 · Steel and glass**
-
-00:04–00:09 · 5s
-
-- **Narration:** “Sometimes, it rises above the streets in steel and glass.”
-- **Visual and purpose:** Emphasize height and scale with a low-angle architecture shot.
-- **Source layers:** B — Contemporary skyscraper architecture footage.
-- **Execution and transition:** M03 vertical reveal. T03 match cut into S03 along the architectural lines.
-- **Provisional audio:** Low impact at the reveal.
-
-**S03 · Behind closed doors**
-
-00:09–00:17 · 8s
-
-- **Narration:** “Sometimes, it is built quietly, behind closed doors, through money, property, influence, and generations of ambition.”
-- **Visual and purpose:** Suggest private wealth and influence through office glass, building details, and reflections.
-- **Source layers:** B — Contemporary architecture and office footage used symbolically.
-- **Execution and transition:** M02 lateral drift. T02 dissolve into historic Manhattan.
-- **Provisional audio:** Subtle piano entry.
-
-### **ACT II — THE CONTRAST**
-
-00:17–00:46
-
-**S04 · New York**
-
-00:17–00:25 · 8s
-
-- **Narration:** “And sometimes, its story begins long before the world is paying attention.”
-- **Visual and purpose:** Bring the audience into historical Manhattan with street-level movement.
-- **Source layers:** A — Verified 1940s Manhattan street footage or still.
-- **Execution and transition:** M01 slow push. Hold the picture for the approved two-second pause, then T02 dissolve into S05.
-- **Provisional audio:** Soft piano and distant traffic. Confirm the pause in Stage 08.
-
-**S05 · The city of ambition**
-
-00:25–00:34 · 9s
-
-- **Narration:** “New York. A city where fortunes are made, empires rise, and ambition is measured against the skyline.”
-- **Visual and purpose:** Establish New York and contrast period and modern skylines.
-- **Source layers:** A — Verified period skyline. B — Contemporary skyline insert where used. C — G02 location label.
-- **Execution and transition:** M02 slow aerial drift. Show serif `NEW YORK` on the spoken city name and fade by about 00:29. T02 into the borough map.
-- **Provisional audio:** Gradual string swell.
-
-**S06 · Manhattan to Queens**
-
-00:34–00:46 · 12s
-
-- **Narration:** “But before the towers, before the headlines, before the name became a global brand, there was Queens. And there was a family.”
-- **Visual and purpose:** Move east from Manhattan to Queens and introduce the residential setting.
-- **Source layers:** C — G01 original 2D borough map and G08 serif `QUEENS, NEW YORK` label. A — Verified period Queens residential image.
-- **Execution and transition:** M05 map pan and zoom with Manhattan and Queens highlighted. T02 from map to archival residential street.
-- **Provisional audio:** Pull the music back and introduce neighborhood ambience.
-
-### **ACT III — THE INHERITANCE**
-
-00:46–01:08
-
-**S07 · Fred Trump**
-
-00:46–00:51 · 5s
-
-- **Narration:** “At the center of that family was Fred Trump,”
-- **Visual and purpose:** Identify Fred Trump with a verified period portrait.
-- **Source layers:** A — Verified Fred Trump archival photograph. C — G03 `FRED TRUMP` name label.
-- **Execution and transition:** M01 slow push-in. T02 dissolve into the residential buildings.
-- **Provisional audio:** Low bass pulse enters.
-
-**S08 · The real estate foundation**
-
-00:51–01:00 · 9s
-
-- **Narration:** “a real estate developer who had already established a successful business constructing and managing residential properties across New York.”
-- **Visual and purpose:** Show the residential business through three verified housing, apartment, or construction images.
-- **Source layers:** A — Verified project imagery. C — G09 borough outlines and subtle serif labels for verified locations.
-- **Execution and transition:** M04 restrained layered parallax. T03 facade match cut.
-- **Provisional audio:** Light construction ambience under music.
-
-**S09 · Wealth and inheritance**
-
-01:00–01:08 · 8s
-
-- **Narration:** “His business would provide his family with wealth, opportunity, and a foundation that few could claim.”
-- **Visual and purpose:** Connect the business's residential holdings to the idea of inheritance.
-- **Source layers:** A — Verified period residential imagery or blueprints. B — Contextual street imagery if needed. C — G04 gold-line graphic.
-- **Execution and transition:** M04 layered parallax and slow pullback. T04 carries the line into S10.
-- **Provisional audio:** Strings begin rising.
-
-### **ACT IV — AMBITION**
-
-01:08–01:42
-
-**S10 · Beyond his father's world**
-
-01:08–01:18 · 10s
-
-- **Narration:** “But one of his children would eventually seek something beyond the world his father had built.”
-- **Visual and purpose:** Shift from the family business to the young Donald.
-- **Source layers:** A — Verified age-appropriate photograph. C — G04 carryover from S09.
-- **Execution and transition:** M01 slow push from shadow. Resolve the line at the edge of the portrait and fade it out. T07 transitions into S11 by reducing a soft blur to sharp focus on the portrait.
-- **Provisional audio:** Music becomes more assertive.
-
-**S11 · Donald John Trump**
-
-01:18–01:30 · 12s
-
-- **Narration:** “His name was Donald John Trump. Born into an established real estate family, he would grow up surrounded by money, competition, business, and expectations.”
-- **Visual and purpose:** Introduce the young Donald with a hero portrait and a period image if useful.
-- **Source layers:** A — Verified age-appropriate portrait and optional second period image. C — G05 `DONALD JOHN TRUMP` label.
-- **Execution and transition:** M01 slow push with slight film movement appropriate to the source. T02 fade into the moving city shot.
-- **Provisional audio:** Music intensifies as restrained percussion enters.
-
-**S12 · The road ahead**
-
-01:30–01:42 · 12s
-
-- **Narration:** “His journey would take him from Queens to Manhattan, from residential properties to ambitious commercial developments. And eventually, far beyond the world of real estate.”
-- **Visual and purpose:** Foreshadow the move from Queens residential property to Manhattan commercial architecture.
-- **Source layers:** A — Verified period Queens residential imagery. B — Contemporary Manhattan commercial architecture footage.
-- **Execution and transition:** M07 forward movement, gradually accelerating. Keep the period-to-modern progression legible. T05 on the musical peak.
-- **Provisional audio:** Orchestral build and rhythmic pulses.
-
-### **ACT V — THE BEGINNING**
-
-01:42–02:13
-
-**S13 · Strip away the persona**
-
-01:42–01:49 · 7s
-
-- **Narration:** “But to understand the man, we must first understand the world that produced him.”
-- **Visual and purpose:** Return from black to the historical setting before the birth reveal.
-- **Source layers:** A — Verified period Queens street footage or photograph.
-- **Execution and transition:** T01 fade up from black into M01 slow push. Preserve existing source texture. T02 soft dissolve.
-- **Provisional audio:** Drop the music to a low drone.
-
-**S14 · The boy**
-
-01:49–01:58 · 9s
-
-- **Narration:** “Not the billionaire. Not the television personality. Not the politician. The boy.”
-- **Visual and purpose:** Narrow to childhood using a period Queens street or symbolic empty sidewalk.
-- **Source layers:** A — Verified period footage or still. B — Empty contemporary sidewalk if clearly contextual. D — Any recreated sidewalk or silhouette, labeled `ILLUSTRATIVE RECONSTRUCTION`. A stand-in cannot be presented as Donald.
-- **Execution and transition:** M06 nearly motionless hold, then T07 fade to black into S15.
-- **Provisional audio:** Sparse piano and near-silence between phrases.
-
-**S15 · The date**
-
-01:58–02:05 · 7s
-
-- **Narration:** “June 14, 1946. Queens, New York. This is where the story begins.”
-- **Visual and purpose:** Reveal the date and place with restrained original typography.
-- **Source layers:** C — G06 date and location graphic.
-- **Execution and transition:** M06 hold. Fade in bold sans-serif `JUNE 14, 1946` on the date, then fade in serif `QUEENS, NEW YORK` on the place. Hold and T02 dissolve into the title.
-- **Provisional audio:** One low impact with reverb. Check the lead-in silence and the exact reveals against Stage 08.
-
-**S16 · Series title reveal**
-
-02:05–02:13 · 8s
-
-- **Narration:** The storyboard specifies a title card at this point. Confirm any spoken title with the Script Master before recording.
-- **Visual and purpose:** Close on the approved two-stage title reveal.
-- **Source layers:** C — G07 original Remotion title composition.
-- **Execution and transition:** M06 hold. Reveal `DONALD TRUMP` and the center-out gold line, then `THE MAKING OF A POWER` and `A DOCUMENTARY SERIES · CHAPTER OPENING`. T07 fade to black for Chapter 01.
-- **Provisional audio:** Final orchestral impact with controlled decay.
-
-## **3. Asset type & acquisition instructions**
+## **Asset type & acquisition instructions**
 
 Classify each source layer using the four categories below. Stage 07 records the final classification, evidence, intended use, and rights of each acquired or created asset.
 
@@ -1172,201 +379,19 @@ AI-generated imagery, recreated environments, and other reconstructions. Apply t
 | --- | --- |
 | Archival | Preserve source identity and respect the original aspect ratio where appropriate. Restore to suit the individual source. |
 | Contemporary stock | Grade for the series while keeping the modern source legible. Avoid simulated archival grain or aging. |
-| Motion graphics | Use the series visual system, with Slate or Midnight surfaces and Antique Gold accents. |
+| Motion graphics | Use the approved visual system for the series and episode. |
 | Reconstruction | Use the on-screen `ILLUSTRATIVE RECONSTRUCTION` label and keep the treatment visually distinct. |
 
 Final treatment will be chosen after the actual assets are selected. Avoid artificially colorizing archival images unless there's a specific creative and historical justification.
 
-## **4. Camera & movement recipes**
+## **Motion, graphics, and transitions**
 
-These movement presets should be reused throughout the Introduction for a consistent visual identity.
+- Choose camera moves and motion treatment to suit each shot's purpose, source, and timing. Record approved movement presets, easing, and any custom animation requirements.
+- List graphics by ID and link them to their shots. Specify what information each graphic conveys, its typography, and how it uses the approved color and visual system. Check safe margins and readability.
+- Record transition types, edit points, overlaps, and durations. Check continuity against storyboard, narration, and music.
+- Plan reusable composition layers for archival material, contemporary footage, reconstruction disclosures, camera motion, graphics, transitions, and audio synchronization.
 
-**Preset M01 — Slow push-in**
-
-Scale 100% → 106–110%. Smooth ease. Used for portraits, architecture, and emotional emphasis.
-
-**Preset M02 — Lateral drift**
-
-Small horizontal move across still imagery. Used for archive photographs and building facades.
-
-**Preset M03 — Vertical reveal**
-
-Bottom-to-top movement along architecture. Used for skyline and skyscraper shots.
-
-**Preset M04 — Parallax depth**
-
-Foreground, midground, background separated and moved subtly. Used for buildings, photos, and maps.
-
-**Preset M05 — Geographic camera**
-
-Map zoom and pan with a clearly defined destination. Used only for the Manhattan-to-Queens transition.
-
-**Preset M06 — Locked composition**
-
-Nearly static. Used for the date and final title reveal to let typography carry the scene.
-
-**Preset M07 — Tracking movement**
-
-Use forward or lateral footage movement with controlled pacing. Match direction across inserts where the sequence calls for it.
-
-**Preset M08 — Custom movement**
-
-Record an approved shot-specific movement, its timing, and the property being animated before implementation.
-
-**Motion rule:** Keep moves restrained. Avoid aggressive zooms, overshooting, whip pans, random shake, and template-style transitions.
-
-## **5. Graphics & typography implementation**
-
-```markdown
-GRAPHIC SYSTEM
-DONALD TRUMP
-THE MAKING OF A POWER
-A DOCUMENTARY SERIES · CHAPTER OPENING
-
-
-#10151E
-
-#263445
-
-#B99B67
-
-#D7D2C7
-
-#FFFFFF
-```
-
-&#91;image: GRAPHIC SYSTEM DONALD TRUMP THE MAKING OF A POWER A DOCUMENTARY SERIES · CHAPTER OPENING #10151E #263445 #B99B67 #D7D2C7 #FFFFFF\]
-
-### **Typography usage**
-
-- **Primary titles:** Heavy uppercase sans-serif; high readability.
-- **Secondary labels:** Elegant serif; smaller, restrained.
-- **Historical dates:** Large bold sans-serif.
-- **Location labels:** Use the series' elegant serif consistently for locations, including borough, map, and on-screen location labels.
-- **Tracking:** Slightly expanded letter spacing on cinematic title cards.
-- **Safe area:** Keep all titles away from the edges and within YouTube-safe framing.
-
-### **Graphics to build**
-
-| Graphic ID | Element | Shot |
-| --- | --- | --- |
-| G01 | Manhattan / Queens map | S06 |
-| G02 | `NEW YORK` location label | S05 |
-| G03 | `FRED TRUMP` name label | S07 |
-| G04 | Property connector line | S09 |
-| G05 | `DONALD JOHN TRUMP` name label | S11 |
-| G06 | Date reveal | S15 |
-| G07 | Main series title | S16 |
-| G08 | `QUEENS, NEW YORK` location label | S06 |
-| G09 | Borough outlines and verified location labels | S08 |
-
-## **6. Editing & transition instructions**
-
-**Transition library**
-
-**T01 — Fade from black**
-
-Opening shot and dramatic scene starts.
-
-**T02 — Film dissolve**
-
-Historical time shifts and atmosphere transitions.
-
-**T03 — Match cut**
-
-Architecture-to-architecture, lines, windows, facades.
-
-**T04 — Graphic transition**
-
-Map movement, gold line, location shifts.
-
-**T05 — Hard cut to black**
-
-Musical peak and anticipation, including the cut after S12.
-
-**T06 — Direct cut**
-
-Join shots at the marked edit point without an overlap.
-
-**T07 — Custom transition**
-
-Record the specific effect, direction, and timing for the shot. The opening uses this for the S10 focus reveal and the fades to black.
-
-**Transition duration guidelines:**
-
-- Dissolves: 12–24 frames
-- Title fades: 8–18 frames
-- Hard cuts: used deliberately, especially on musical accents
-- Gold line transitions: continuous movement, not wipe-template effects
-
-These are starting points, not fixed values; the final editor may adjust to the narration and music.
-
-## **7. Remotion implementation map**
-
-The shot list will be structured so the sequence can be built as reusable components instead of one monolithic animation.
-
-```mermaid
-flowchart TD
-    A[INTRO Composition · 133 sec] --> B[Act I · Power]
-    A --> C[Act II · Contrast]
-    A --> D[Act III · Inheritance]
-    A --> E[Act IV · Ambition]
-    A --> F[Act V · Beginning]
-
-    B --> B1[S01–S03]
-    C --> C1[S04–S06]
-    D --> D1[S07–S09]
-    E --> E1[S10–S12]
-    F --> F1[S13–S16]
-
-    B1 --> G[Reusable Shot Components]
-    C1 --> G
-    D1 --> G
-    E1 --> G
-    F1 --> G
-
-    G --> H[Archive Layer]
-    G --> I[Camera Motion]
-    G --> J[Graphics / Text]
-    G --> K[Transitions]
-    G --> L[Audio Sync]
-```
-
-### **Component structure**
-
-| Component | Responsibility |
-| --- | --- |
-| `IntroComposition` | Master 133-second timeline |
-| `ActSequence` | Group scenes into narrative acts |
-| `ArchiveShot` | Type A still or video, source-respecting crop, texture, and movement |
-| `CinematicShot` | Type B contemporary footage treatment |
-| `ReconstructionShot` | Type D footage and its required on-screen disclosure, including when layered into a mixed shot |
-| `MapSequence` | Manhattan → Queens animation |
-| `TextReveal` | Names, dates, titles |
-| `GoldLineGraphic` | Recurring visual motif |
-| `TransitionLayer` | Dissolves, fades, cuts |
-| `AudioTrackManager` | Narration, music, ambience, accents |
-
-This is the component blueprint—not code production yet. Actual Remotion coding and scene animation are later workflow stages.
-
-## **8. Deliverables & handoff**
-
-### **What Stage 06 establishes**
-
-- Every shot has a defined source type.
-- Every shot has a time window.
-- Every shot has an acquisition or creation method.
-- Every shot has camera movement or animation instructions.
-- Every graphic is assigned an ID.
-- Transition logic is defined.
-- Archival and illustrative footage are visually distinguishable.
-- The Remotion composition structure is planned.
-
-**Deliverable** — Shot List vX, with stable shot and library IDs, source-layer requirements, and the timing and approval dependencies identified above.
-
-## **9. Review and approval**
-
-**Stage 06 status:** Awaiting review and approval. Finalize the execution plan against the approved Stage 05 specification and hand off layer requirements to Stage 07. Keep the approved Stage 04 baseline unless it is explicitly reopened.
+**Deliverable and approval gate** — Approve Shot List vX with stable IDs, shot timing, layer-level sourcing, and the visual execution plan. Hand off the asset requirements and disclosure needs to Stage 07.
 
 # **07 - Asset, Source & Rights Register**
 
@@ -1419,7 +444,7 @@ Record separate category and asset IDs for the layers of a mixed shot. Apply the
 3. Use simple camera moves only where they affect the timing review. Add temporary versions of title, date, and location graphics.
 4. Revisit the Audience Value & Payoff Review against the timed animatic. Check engagement, narrative clarity, pacing, tension, breathing room, transitions, visual coverage, narration density, and any dead space. Resolve issues before detailed animation.
 
-**Deliverable and approval gate** — Approved timecoded animatic with narration, provisional music and sound, and shot placements. Check that the narration flows naturally, images support the spoken content, shot lengths feel intentional, and the opening establishes the intended tone. Verify the major reveals and title and date timing against the VO, and reconcile total runtime before final motion.
+**Deliverable and approval gate** — Approved timecoded animatic with narration, provisional music and sound, and shot placements. Check that the narration flows naturally, images support the spoken content, shot lengths feel intentional, and the episode's opening establishes the intended tone. Verify the major reveals and title and date timing against the VO, and reconcile total runtime before final motion.
 
 # **10 - Motion Design, Animation & Compositing**
 
@@ -1436,7 +461,7 @@ Choose the simplest motion treatment that meets the shot's narrative and visual 
 
 ## **Reusable Remotion library**
 
-Build and test recurring components with defined parameters and the series visual identity. Include titles and chapter cards, dates and locations, lower thirds, maps and routes, timelines and diagrams, the gold-line connector, image movement, parallax, transitions, disclosure labels, captions, and audio synchronization helpers.
+Build and test recurring components with defined parameters and the series visual identity. Include titles and chapter cards, dates and locations, lower thirds, maps and routes, timelines and diagrams, connectors, image movement, parallax, transitions, disclosure labels, captions, and audio synchronization helpers.
 
 Use blur, light, masks, depth, haze, lens treatment, glow, motion blur, grading, and source-appropriate film texture where they serve a particular shot. Test matting for layered compositions, foreground separation, map integration, or transitions. Review matte edges, artifacts, hardware compatibility, and render performance before committing.
 
@@ -1452,14 +477,7 @@ Build the soundtrack around intelligible narration. Use music for tension and re
 
 Plan the musical progression from the opening mood through transitions, escalation, reveals, pullback, silence, title impact, and the exit into the next chapter. Time music ducking to the recorded voice and its emphasis. Match ambience to the setting and keep sound effects from implying unsupported historical events. Keep major impacts selective and check dynamics, clarity, and continuity across shots.
 
-| Audio master target | Proposed baseline |
-| --- | --- |
-| Sample rate and bit depth | 48 kHz, 24-bit master |
-| Integrated loudness | Approximately −14 LUFS as a starting target |
-| True peak | −1 dBTP as a starting ceiling |
-| Playback review | Stereo speakers and headphones. Check balance, intelligibility, and dynamic range. |
-
-Approve audio targets in Stage 05 and verify them in Stage 13.
+Use the approved Stage 05 sample rate, bit depth, loudness, and true-peak targets. Review balance, intelligibility, and dynamic range on speakers and headphones. Verify the result during Stage 13.
 
 **Deliverable and approval gate** — Final music arrangement, ambience, sound design, mix, audio master, and synchronization verification.
 
@@ -1499,6 +517,10 @@ Approve audio targets in Stage 05 and verify them in Stage 13.
 
 **Deliverable and approval gate** — Release-approved master and production archive after all applicable checks pass.
 
+# **YouTube publication**
+
+After Stage 13 approval, upload the approved master, prepare its metadata and thumbnail, and complete publication checks. Review playback, presentation, and publication details through the YouTube upload workflow. After publication, use the audience-retention review below when data becomes available.
+
 # **Production-wide standards**
 
 ## **Post-release audience retention**
@@ -1514,7 +536,7 @@ Use YouTube analytics as editorial research when data is available for a publish
 
 Maintain one authoritative production record for narration and storyboard versions, master timecode, technical specifications, shot and asset IDs, graphic and movement IDs, transition IDs, source classification, approvals, and open decisions. Link the stage deliverables, each chapter's Narrative Retention Blueprint and Audience Value & Payoff Review, and any post-release retention findings from that record.
 
-When a change affects a previously approved stage, identify affected stages and update their records together. A shot duration change may affect the storyboard, shot list, VO cues, animatic, music, transition, and master timeline. Record the revised version and approval before replacing the baseline.
+Keep approved stages locked. When factual accuracy, technical feasibility, rights, continuity, or quality requires a correction, flag the specific issue, explain why it matters, identify the stages and deliverables it affects, and request user approval before making a change. Once approved, make the targeted correction, update dependencies, record the new approval, and resume the handoff.
 
 | Status | Meaning |
 | --- | --- |
@@ -1529,7 +551,7 @@ Use each stage's deliverable and exit criteria to document approval. Keep design
 
 ## **Dependencies and parallel work**
 
-Move from verified research and creative direction to the script, storyboard, technical specification, and shot list. Build the animatic after recording and timing VO. Begin final animation after animatic approval and asset clearance. Finish and check the rendered master before delivery.
+Begin downstream work after Stage 01 approval. Advance through the stage gates and complete the approved handoff before proceeding. Preparatory work may overlap when the required inputs are approved and the handoff allows it. Build the animatic after recording and timing the voiceover. Begin final animation after animatic approval and asset clearance. Finish and review the rendered master before delivery.
 
 | Work that can overlap | Start when |
 | --- | --- |
@@ -1541,4 +563,4 @@ Move from verified research and creative direction to the script, storyboard, te
 | Rights investigation | Candidate assets are identified |
 | Complex shot tests | The shot list identifies the need |
 
-Use the opening to test this framework. Record production findings, reusable components, and targeted improvements for future chapters.
+Record production findings, reusable components, and targeted improvements for future chapters.
