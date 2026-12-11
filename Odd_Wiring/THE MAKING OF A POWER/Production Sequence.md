@@ -12,6 +12,93 @@ The goal is to establish a pipeline that can carry every future chapter from res
 
 Our previous approval gates should not prevent improvements. If an approved stage needs to change because a better production method is identified, we should reopen it, make the targeted correction, and reapprove it.
 
+## **Documentary Editorial Identity, Audience Promise & Narrative Strategy**
+
+**Editorial addendum — PROPOSED.** The series identity is agreed. This addendum documents how to apply it across the approved 13-stage production baseline. [December 10 editorial handoff](Chat_dec_10_26_11am.md)
+
+### **Editorial identity and audience promise**
+
+**DONALD TRUMP: THE MAKING OF A POWER** is an investigative historical biography told through cinematic storytelling. It promises viewers a better-informed understanding of how Donald Trump's life and power developed. Historical evidence guides the story, including when it complicates expectations. Structure, visuals, sound, and pacing give the investigation narrative momentum and emotional depth.
+
+| Discipline | Responsibility |
+| --- | --- |
+| Investigative historical research | Establish what happened and what the evidence supports |
+| Historical biography | Explain people, relationships, circumstances, decisions, and consequences |
+| Cinematic storytelling | Make the history engaging through structure, visuals, sound, and pacing |
+
+Balance all three disciplines. Preserve the meaning of historical evidence in cinematic treatments. Make rigorous reporting engaging. Keep the investigation independent of partisan advocacy and draw dramatic tension from documented developments.
+
+### **Central question**
+
+**How was Donald Trump's power built, transformed, challenged and ultimately exercised?**
+
+Connect the periods of his life while accounting for contingency, competing explanations, and events with several contributing causes. Pursue these themes where the evidence supports them.
+
+- Family and inherited circumstances.
+- Wealth, opportunity, and business.
+- Relationships and networks of influence.
+- Ambition and strategic decisions.
+- Public image and media.
+- Successes, failures, and controversies.
+- Reinvention and adaptation.
+- Political development and the acquisition and exercise of power.
+
+### **Mandatory editorial deliverables**
+
+| Deliverable | Owner and timing |
+| --- | --- |
+| Documentary Editorial Proposition | Stage 02 creates the series-wide proposition, audience promise, and chapter identity. |
+| Narrative Retention Blueprint | Stage 03 creates the episode-specific blueprint. Stage 04 tests it before storyboard approval. |
+| Audience Value & Payoff Review | Stage 04 creates the episode review. Revisit it in the Stage 09 animatic, Stage 12 finishing, and Stage 13 release review. |
+
+### **Integration across the 13 stages**
+
+| Stage | Editorial application |
+| --- | --- |
+| 01 · Historical Research & Fact Verification | Identify underexplored connections, evidence gaps, and competing accounts. |
+| 02 · Narrative & Creative Direction | Establish the series proposition, audience promise, and chapter identity. |
+| 03 · Script & Narration Development | Build the episode's retention blueprint and narrative progression. |
+| 04 · Storyboard | Test what the visuals convey and how they support curiosity, reveals, and payoff. |
+| 05 · Technical Architecture & Production Specification | Support documentary-specific visual storytelling with reusable components. |
+| 06 · Shot List & Visual Execution Plan | Give every shot a narrative purpose. |
+| 07 · Asset, Source & Rights Register | Prioritize assets that carry evidence or explain developments. |
+| 08 · Narration Recording & Audio Timing | Preserve natural storytelling rhythm and emphasis. |
+| 09 · Audio-First Animatic / Leica Reel | Test engagement, pacing, and narrative clarity in the timed sequence. |
+| 10 · Motion Design, Animation & Compositing | Use movement and graphics to reveal information and sustain attention. |
+| 11 · Sound Design, Music & Final Audio Mix | Support tension, atmosphere, emotional progression, and silence. |
+| 12 · Final Edit, Integration & Finishing | Check that the finished narrative delivers its editorial promise. |
+| 13 · Quality Control, Mastering & Delivery | Include editorial integrity and audience value in final approval. |
+
+### **Sequence test**
+
+Ask what the audience would lose if a significant sequence were removed. A sequence earns its place when it does at least one of the following.
+
+- Reveals new information.
+- Explains a historical development.
+- Establishes necessary context.
+- Demonstrates a relationship or consequence.
+- Introduces a meaningful complication.
+- Provides evidence.
+- Develops the emotional or narrative experience.
+- Prepares the audience for a significant development.
+
+Reconsider sequences with no clear contribution, including repeated exposition, unnecessary biographical detours, or cinematic filler.
+
+### **Editorial approval checklist**
+
+- [ ] The episode has a clear central historical question.
+- [ ] The audience has a compelling reason to watch.
+- [ ] The narrative offers information beyond familiar biographical milestones.
+- [ ] Important claims are supported by credible evidence.
+- [ ] Events are connected through documented context and consequences.
+- [ ] Contradictions and competing interpretations are treated fairly.
+- [ ] The narrative contains meaningful progression and discovery.
+- [ ] Every significant sequence earns its place.
+- [ ] The visuals convey information and support what the narration establishes.
+- [ ] Dramatic tension comes from documented history.
+- [ ] The episode delivers its opening promise.
+- [ ] The ending provides a meaningful payoff and, where appropriate, forward momentum.
+
 ## **Documentary production pipeline**
 
 ### **PRE-PRODUCTION · RESEARCH & DESIGN**
@@ -48,7 +135,7 @@ Our previous approval gates should not prevent improvements. If an approved stag
 
 **13** — Quality Control, Mastering & Delivery
 
-**Framework v2 status — PROPOSED.** The opening is the pilot for a reusable chapter-to-master workflow. Existing creative and storyboard approvals govern the current opening. New technical decisions and stage deliverables receive their own approvals.
+**Framework v2 status — APPROVED BASELINE.** As recorded in the December 10 handoff, the 13-stage workflow is approved and locked. The opening is the pilot for the chapter-to-master workflow. Existing creative and storyboard approvals govern the current opening. Technical decisions and stage deliverables receive their own approvals. The editorial identity is agreed and the editorial addendum is proposed.
 
 # **01 - Historical Research & Fact Verification**
 
@@ -83,11 +170,18 @@ This stage governs the creative and editorial direction for each episode. Stage 
 
 ### **Documentary Editorial Proposition**
 
-**How was the power built?** What does the way it was built reveal about Donald Trump and the circumstances that made his rise possible?
+The series examines how Donald Trump's power developed through the people, circumstances, decisions, opportunities, conflicts, and historical events that shaped his public life. Its distinctive contribution is to investigate the connections between familiar milestones through documented evidence, historical context, and original visual storytelling. Each chapter takes up a specific connection and adds to the audience's understanding of the wider story.
 
-The series investigates how family, capital, relationships, opportunities, business decisions, public image, setbacks, and reinventions helped shape the path to political power. Each chapter tests a specific connection between milestones and gives viewers a new piece of the larger answer. Use the fact ledger to distinguish documented causes, contributing conditions, disputed explanations, and connections the evidence cannot establish.
+The series proposition records six decisions.
 
-**Recommended series identity — pending approval.** Combine investigative historical biography with cinematic storytelling. Use documented evidence and competing accounts to test the narrative, including where the evidence complicates it.
+1. What distinguishes the series from existing coverage?
+2. What central question drives the series?
+3. What does the audience gain from watching?
+4. What is the series' editorial position?
+5. Which evidence and storytelling methods distinguish the approach?
+6. Which editorial boundaries govern evidence, advocacy, and dramatization?
+
+Use the fact ledger to distinguish documented causes, contributing conditions, disputed explanations, and connections the evidence cannot establish.
 
 ### **Editorial & Documentary Principles**
 
@@ -121,24 +215,9 @@ Establish reusable:
 - Visualize documented finances, timelines, relationships, and business structures when those details help explain a development.
 - Build sequences around original records and documents when the audience can learn from what the material shows. Carry the source and relevant context into the shot plan.
 
-### **Narrative Retention Blueprint**
-
-Create a separate blueprint for each chapter in Stage 02, use it to guide the script, and resolve it before storyboard approval in Stage 04. State what the chapter offers someone familiar with the broad biography. Build the sequence around less familiar connections, a question worth answering, documented contradictions, evidence viewers can examine, and new information that keeps the story moving.
-
-| Beat | What the chapter must establish |
-| --- | --- |
-| Opening question | A historical question, contradiction, or outcome the viewer wants to understand |
-| Necessary context | The people, circumstances, and background needed to follow the story |
-| Developing story | The decisions, relationships, evidence, and consequences that move the answer forward |
-| Complication | A documented setback, contradiction, or change in circumstances that changes what is at stake |
-| Revelation | A finding or new understanding that changes how viewers read what came before |
-| Next unanswered question | A real question arising from the chapter's conclusion that gives the next chapter a purpose |
-
-Give the audience a satisfying answer within the chapter. Use a forward question where the history supports one, and let the chapter close on its conclusion when that serves it best.
-
 ### **Deliverable**
 
-Series Documentary Editorial Proposition, creative direction, editorial principles, visual identity specifications, chapter-specific mood and approach, and a separate Narrative Retention Blueprint for each chapter.
+Series Documentary Editorial Proposition and audience promise, creative direction, editorial principles, visual identity specifications, and chapter-specific identity, mood, and approach.
 
 ## **1. Creative direction**
 
@@ -373,7 +452,7 @@ Deep, authoritative voice
 
 # **03 - Script & Narration Development**
 
-- Use the Stage 02 Narrative Retention Blueprint to plan what each sequence reveals, what evidence supports it, and how the chapter delivers its payoff.
+- Use the episode's Narrative Retention Blueprint to plan what each sequence reveals, what evidence supports it, and how the chapter delivers its payoff.
 - Narration written against verified historical facts.
 - Narration source/claim traceability.
 - Spoken name and date pronunciation notes.
@@ -383,9 +462,25 @@ Deep, authoritative voice
 - Chapter transition and continuity with preceding/following episodes.
 - Script revision number and approval status.
 
-### **Deliverable**
+### **Narrative Retention Blueprint**
 
-Script Master vX — the authoritative approved narration version. Every subsequent production stage must use this version unless an approved revision is issued.
+Develop a separate blueprint for each episode alongside the script. State what the episode offers a viewer already familiar with the broad biography. Use the blueprint to arrange the evidence, progression, and payoff, then take it to Stage 04 for storyboard review.
+
+| Beat | What the episode establishes |
+| --- | --- |
+| Opening hook | A compelling historical question, contradiction, outcome, or unresolved issue |
+| Context | The people, circumstances, and background the audience needs to follow the story |
+| Progression | The events, decisions, relationships, evidence, and consequences that advance the story |
+| Complication | A documented challenge, setback, contradiction, or unexpected development |
+| Revelation | New evidence or understanding that gives earlier events more meaning |
+| Payoff and continuation | A satisfying answer to the episode's central question and, where appropriate, the next historical question |
+
+Adapt the order and emphasis to the history. Give the episode a complete conclusion when that best serves the material.
+
+### **Deliverables**
+
+- Script Master vX — the authoritative approved narration version. Every subsequent production stage must use this version unless an approved revision is issued.
+- Episode Narrative Retention Blueprint — required before storyboard approval.
 
 ## **1. Complete spoken-word narration**
 
@@ -773,7 +868,9 @@ Items to verify during production
 
 ### **Audience Value & Payoff Review**
 
-Complete this review before approving a new or reopened chapter storyboard. Use the Stage 02 Narrative Retention Blueprint and test it against the actual sequence. Record the answers and any required revisions with the storyboard approval.
+Create this review in Stage 04 before approving a new or reopened storyboard. Test the Stage 03 Narrative Retention Blueprint against the visual sequence. Verify that the episode delivers new historical information, meaningful context, clear progression, credible evidence, a satisfying answer, and a contribution to the wider series.
+
+Record the answers and required revisions with the storyboard approval. Revisit the same review in Stages 09, 12, and 13. Use the governing sequence test and editorial checklist to evaluate each version.
 
 | Review question | What to verify |
 | --- | --- |
@@ -1320,7 +1417,7 @@ Record separate category and asset IDs for the layers of a mixed shot. Apply the
 1. Place the approved narration, including pauses and silence, on the master timeline.
 2. Add temporary music and sound accents. Place the storyboard frames or temporary visual assets at the shot boundaries.
 3. Use simple camera moves only where they affect the timing review. Add temporary versions of title, date, and location graphics.
-4. Review pacing, tension, breathing room, transitions, visual coverage, narration density, and any dead space. Resolve issues before detailed animation.
+4. Revisit the Audience Value & Payoff Review against the timed animatic. Check engagement, narrative clarity, pacing, tension, breathing room, transitions, visual coverage, narration density, and any dead space. Resolve issues before detailed animation.
 
 **Deliverable and approval gate** — Approved timecoded animatic with narration, provisional music and sound, and shot placements. Check that the narration flows naturally, images support the spoken content, shot lengths feel intentional, and the opening establishes the intended tone. Verify the major reveals and title and date timing against the VO, and reconcile total runtime before final motion.
 
@@ -1372,7 +1469,7 @@ Approve audio targets in Stage 05 and verify them in Stage 13.
 2. Verify synchronization, shot and program durations, transitions, continuity, and matte edges.
 3. Match exposure, contrast, and color where appropriate. Preserve genuine archival characteristics and aspect ratio. Keep modern imagery identifiable and clearly disclose reconstruction. Apply the series palette to graphics and typography.
 4. Verify names, dates, locations, spelling, safe margins, and readability on TV and desktop. Check all disclosures and credits against Stage 07.
-5. Render and watch a complete review master, apply approved revisions, and render the integrated master for Stage 13.
+5. Render and watch a complete review master. Revisit the Audience Value & Payoff Review to test whether the finished narrative delivers its editorial promise. Apply approved revisions and render the integrated master for Stage 13.
 
 **Deliverable and approval gate** — Reviewed, integrated documentary master for quality control.
 
@@ -1383,6 +1480,7 @@ Approve audio targets in Stage 05 and verify them in Stage 13.
 - [ ] Verify substantive historical claims against the fact ledger, including names, dates, locations, figures, and quotes.
 - [ ] Check causal language, attributed motivations, and the pairing of narration with visuals against the evidence.
 - [ ] Verify archival context, reconstruction disclosures, rights, licenses, and required credits.
+- [ ] Revisit the Audience Value & Payoff Review on the rendered master and complete the editorial approval checklist before release.
 
 ## **Visual and audio QC**
 
@@ -1405,7 +1503,12 @@ Approve audio targets in Stage 05 and verify them in Stage 13.
 
 ## **Post-release audience retention**
 
-When YouTube audience-retention data is available for a published chapter, review where viewers leave, rewatch, skip, or remain engaged. Compare those points with the chapter's actual edits and the Stage 04 review. Treat the patterns as signals of viewer behavior and record plausible explanations and changes to test in later chapters.
+Use YouTube analytics as editorial research when data is available for a published episode.
+
+1. **Measure.** Review audience retention, average view duration, percentage viewed, and significant drop-off points. Note where viewers leave, skip, rewatch, or remain engaged.
+2. **Investigate.** Compare those points with narration, scene changes, pacing, explanations, and reveals.
+3. **Learn.** Record plausible explanations for sustained attention, confusion, repetition, or disengagement. Review the sequence's purpose alongside any retention dip.
+4. **Apply.** Use the findings to improve the next episode's narrative and production planning.
 
 ## **Master project record and change control**
 
