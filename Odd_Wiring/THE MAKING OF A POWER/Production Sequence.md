@@ -81,6 +81,14 @@ No script claim that materially affects the historical narrative should proceed 
 
 This stage governs the creative and editorial direction for each episode. Stage 05 owns the technical production specification.
 
+### **Documentary Editorial Proposition**
+
+**How was the power built?** What does the way it was built reveal about Donald Trump and the circumstances that made his rise possible?
+
+The series investigates how family, capital, relationships, opportunities, business decisions, public image, setbacks, and reinventions helped shape the path to political power. Each chapter tests a specific connection between milestones and gives viewers a new piece of the larger answer. Use the fact ledger to distinguish documented causes, contributing conditions, disputed explanations, and connections the evidence cannot establish.
+
+**Recommended series identity — pending approval.** Combine investigative historical biography with cinematic storytelling. Use documented evidence and competing accounts to test the narrative, including where the evidence complicates it.
+
 ### **Editorial & Documentary Principles**
 
 - Factual accuracy takes precedence over dramatic convenience.
@@ -106,9 +114,31 @@ Establish reusable:
 - Image treatment
 - Sound identity
 
+### **Visual storytelling with evidence**
+
+- Use verified archival photographs, footage, and reporting to show what can be established about a person, place, or event.
+- Use maps to explain where events took place and how locations shaped or connected them.
+- Visualize documented finances, timelines, relationships, and business structures when those details help explain a development.
+- Build sequences around original records and documents when the audience can learn from what the material shows. Carry the source and relevant context into the shot plan.
+
+### **Narrative Retention Blueprint**
+
+Create a separate blueprint for each chapter in Stage 02, use it to guide the script, and resolve it before storyboard approval in Stage 04. State what the chapter offers someone familiar with the broad biography. Build the sequence around less familiar connections, a question worth answering, documented contradictions, evidence viewers can examine, and new information that keeps the story moving.
+
+| Beat | What the chapter must establish |
+| --- | --- |
+| Opening question | A historical question, contradiction, or outcome the viewer wants to understand |
+| Necessary context | The people, circumstances, and background needed to follow the story |
+| Developing story | The decisions, relationships, evidence, and consequences that move the answer forward |
+| Complication | A documented setback, contradiction, or change in circumstances that changes what is at stake |
+| Revelation | A finding or new understanding that changes how viewers read what came before |
+| Next unanswered question | A real question arising from the chapter's conclusion that gives the next chapter a purpose |
+
+Give the audience a satisfying answer within the chapter. Use a forward question where the history supports one, and let the chapter close on its conclusion when that serves it best.
+
 ### **Deliverable**
 
-Creative direction, editorial principles, visual identity specifications, chapter-specific mood and approach.
+Series Documentary Editorial Proposition, creative direction, editorial principles, visual identity specifications, chapter-specific mood and approach, and a separate Narrative Retention Blueprint for each chapter.
 
 ## **1. Creative direction**
 
@@ -121,6 +151,8 @@ Instead, we'll begin with the contrast between the towering Manhattan skyline an
 The opening should make the audience curious about one central question:
 
 *How did a boy born into an established real estate family begin a journey that would eventually take him to the highest office in America?*
+
+The opening introduces the series question, **How was the power built?**, through the contrast between Manhattan and Queens. It makes a promise to investigate how the rise became possible. It leaves the detailed story of his childhood for Chapter 01.
 
 ### **Creative specifications**
 
@@ -341,6 +373,7 @@ Deep, authoritative voice
 
 # **03 - Script & Narration Development**
 
+- Use the Stage 02 Narrative Retention Blueprint to plan what each sequence reveals, what evidence supports it, and how the chapter delivers its payoff.
 - Narration written against verified historical facts.
 - Narration source/claim traceability.
 - Spoken name and date pronunciation notes.
@@ -737,6 +770,21 @@ Items to verify during production
 - **Title reveal:** Keep the final title elegant, restrained, and memorable; avoid excessive effects.
 
 ## **5. Review and approval**
+
+### **Audience Value & Payoff Review**
+
+Complete this review before approving a new or reopened chapter storyboard. Use the Stage 02 Narrative Retention Blueprint and test it against the actual sequence. Record the answers and any required revisions with the storyboard approval.
+
+| Review question | What to verify |
+| --- | --- |
+| Why should someone watch this chapter? | A clear reason to watch for viewers who may already know the major milestones |
+| What does the audience learn? | Specific new information or understanding backed by evidence |
+| What is genuinely surprising? | A documented discovery or connection that changes the viewer's perspective |
+| What question keeps the viewer watching? | A central question sustained by the sequence |
+| Where could the viewer lose interest? | Repetition, long stretches without a development, or missing context |
+| What new information arrives throughout? | Scenes that advance the answer, deepen understanding, or prepare a significant development |
+| What is the payoff? | A conclusion that delivers the opening's promise of new understanding |
+| Why watch the next chapter? | A question that arises naturally from the conclusion and matters to the wider series |
 
 ### **Stage 04 status**
 
@@ -1355,9 +1403,13 @@ Approve audio targets in Stage 05 and verify them in Stage 13.
 
 # **Production-wide standards**
 
+## **Post-release audience retention**
+
+When YouTube audience-retention data is available for a published chapter, review where viewers leave, rewatch, skip, or remain engaged. Compare those points with the chapter's actual edits and the Stage 04 review. Treat the patterns as signals of viewer behavior and record plausible explanations and changes to test in later chapters.
+
 ## **Master project record and change control**
 
-Maintain one authoritative production record for narration and storyboard versions, master timecode, technical specifications, shot and asset IDs, graphic and movement IDs, transition IDs, source classification, approvals, and open decisions. Link the stage deliverables from that record.
+Maintain one authoritative production record for narration and storyboard versions, master timecode, technical specifications, shot and asset IDs, graphic and movement IDs, transition IDs, source classification, approvals, and open decisions. Link the stage deliverables, each chapter's Narrative Retention Blueprint and Audience Value & Payoff Review, and any post-release retention findings from that record.
 
 When a change affects a previously approved stage, identify affected stages and update their records together. A shot duration change may affect the storyboard, shot list, VO cues, animatic, music, transition, and master timeline. Record the revised version and approval before replacing the baseline.
 
