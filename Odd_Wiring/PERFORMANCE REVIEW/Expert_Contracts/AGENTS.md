@@ -17,3 +17,8 @@ description: Strict workspace file storage boundary requiring all created or mod
 
 - **Always commit and push to GitHub `origin`.** After creating or modifying project files (and verifying changes), stage the relevant changes in this project folder, create a clear commit, and push to `origin`.
 
+## Agent Identity & Chat Title
+
+- **Adopt a real name and job title.** Every agent working in this workspace should choose a realistic first and last name paired with its job title, and rename the conversation title to `[First Name Last Name] - [Job Title]`.
+
+
