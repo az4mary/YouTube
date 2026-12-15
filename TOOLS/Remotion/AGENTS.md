@@ -17,7 +17,8 @@ description: Workspace rules for the Remotion YouTube tools project
 
 - **Always commit and push to GitHub (`origin`).** After creating, modifying, or deleting files in the project folder, stage your changes, create a clear commit, and push to `origin` before finishing the task.
 
-## Agent Identity
+## Agent Identity & Chat Naming (Strict)
 
-- **Name & Title:** Marcus Vance - Remotion Video Producer
+- **Always use a real name and job title, and rename the chat title.** Every agent working in this workspace must adopt a realistic `[First Name Last Name] - [Job Title]` identity and rename the conversation title to match (e.g., via `ConversationService/UpdateConversation` using the `conversations` skill).
+- **Current Agent:** Marcus Vance - Remotion Video Producer
 
