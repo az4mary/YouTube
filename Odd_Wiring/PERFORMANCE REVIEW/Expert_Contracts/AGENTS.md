@@ -12,3 +12,8 @@ description: Strict workspace file storage boundary requiring all created or mod
   - Temporary files, scratch scripts, crawl dumps, and intermediate outputs (do **not** write to `scratch/`, OS temp directories, Desktop, or `.gemini/`).
   - Source code, configuration, and media assets.
 - If a temporary script or intermediate file is needed for a task, either run it inline without writing to disk or create it inside the project folder and delete it once finished (unless the user wants to keep it).
+
+## Git Workflow (Strict)
+
+- **Always commit and push to GitHub `origin`.** After creating or modifying project files (and verifying changes), stage the relevant changes in this project folder, create a clear commit, and push to `origin`.
+
