@@ -1,0 +1,270 @@
+{
+  "framework_version": "2.0.0",
+  "owner": {
+    "name": "Nadia Okafor",
+    "role": "Longform YouTube QC Expert"
+  },
+  "scope": "Universal production-grade Quality Control (QC) benchmark specification for all long-form YouTube videos (8 to 120+ minutes) across 8 production archetypes, designed for human producers and consulting AI agents.",
+  "release_gates": {
+    "PASS": {
+      "max_p0_defects": 0,
+      "max_unresolved_p1_defects": 0,
+      "min_total_score": 90,
+      "min_pillar_percentage": 75
+    },
+    "CONDITIONAL_PASS": {
+      "max_p0_defects": 0,
+      "max_unresolved_p1_defects": 3,
+      "min_total_score": 80,
+      "max_total_score": 89.99,
+      "min_pillar_percentage": 65
+    },
+    "FAIL": {
+      "triggers": [
+        "p0_defects >= 1",
+        "total_score < 80",
+        "any_pillar_percentage < 65"
+      ]
+    }
+  },
+  "p0_auto_fail_gates": [
+    {
+      "id": "P0-01",
+      "name": "Stream & Frame Integrity",
+      "fail_condition": "Unintended black frames, dropped/frozen frames > 0.5s, offline media slates, render corruption, or interlacing combing."
+    },
+    {
+      "id": "P0-02",
+      "name": "A/V Synchronization",
+      "fail_condition": "Lip-sync or hit-point drift exceeding +/-2 frames (> +45 ms early or < -45 ms late strict; hard ceiling -125 ms)."
+    },
+    {
+      "id": "P0-03",
+      "name": "Audio Clipping & Phase Collapse",
+      "fail_condition": "Sustained digital clipping, True Peak > -0.3 dBTP, severe hum/distortion, or negative stereo phase correlation (< 0) collapsing dialogue in mono."
+    },
+    {
+      "id": "P0-04",
+      "name": "Voice Intelligibility",
+      "fail_condition": "Primary dialogue unintelligible on mobile phone speakers due to extreme room reverb, mic failure, AI-TTS gibberish/hallucinations, or music overpowering speech."
+    },
+    {
+      "id": "P0-05",
+      "name": "Broken Compositing & Keying",
+      "fail_condition": "Matte holes, background bleed-through, severe green/blue spill halos, jagged roto tearing, or stretched aspect ratio."
+    },
+    {
+      "id": "P0-06",
+      "name": "Photosensitive Epilepsy (PSE) Safety",
+      "fail_condition": "Violates ITU-R BT.1702 / WCAG 2.3.1 (> 3 high-luminance or saturated-red flashes per second across > 25% of screen area)."
+    },
+    {
+      "id": "P0-07",
+      "name": "Factual, Spelling & Data Integrity",
+      "fail_condition": "Misspelled names, brands, or titles; broken on-screen math; wrong units; or demonstrably false visual labels/claims."
+    },
+    {
+      "id": "P0-08",
+      "name": "Copyright & Asset Rights",
+      "fail_condition": "Unlicensed/un-whitelisted music, watermarked stock clips, or uncleared third-party footage beyond defensible Fair Use."
+    },
+    {
+      "id": "P0-09",
+      "name": "Synthetic / Altered Content Disclosure",
+      "fail_condition": "Realistic AI voice cloning, face-swapping, or fabricated real-world scenes missing YouTube Studio Altered or Synthetic Content disclosure."
+    },
+    {
+      "id": "P0-10",
+      "name": "FTC Paid Promotion Compliance",
+      "fail_condition": "Sponsored or material-connection segment lacking audible + visual disclosure and YouTube Studio Contains paid promotion flag."
+    },
+    {
+      "id": "P0-11",
+      "name": "Privacy & Security Redaction",
+      "fail_condition": "Exposed PII, passwords, API keys, OAuth tokens, private browser tabs, or unconsented sensitive bystander details."
+    },
+    {
+      "id": "P0-12",
+      "name": "Severe Policy & Monetization Violation",
+      "fail_condition": "Hate speech, slurs, graphic harm, unframed YMYL claims without disclaimers, or deceptive clickbait contradicting packaging variants."
+    }
+  ],
+  "pillars": [
+    { "id": "P1", "key": "technical_delivery", "name": "Technical Delivery, Encoding & Color Pipeline", "base_weight": 10 },
+    { "id": "P2", "key": "audio_engineering", "name": "Audio Engineering, Loudness & Sound Design", "base_weight": 20 },
+    { "id": "P3", "key": "visual_craft", "name": "Visual Craft, Camera, Lighting & Compositing", "base_weight": 15 },
+    { "id": "P4", "key": "motion_design", "name": "Motion Design, Typography & Info Architecture", "base_weight": 10 },
+    { "id": "P5", "key": "pacing_retention", "name": "Long-Form Structure, Pacing & Retention", "base_weight": 20 },
+    { "id": "P6", "key": "editorial_brand", "name": "Editorial Accuracy, Continuity & Brand Fidelity", "base_weight": 10 },
+    { "id": "P7", "key": "platform_accessibility", "name": "YouTube Safe Zones, CTV/Mobile & Accessibility", "base_weight": 10 },
+    { "id": "P8", "key": "policy_compliance", "name": "Policy, Monetization, Mid-Rolls & Compliance Hygiene", "base_weight": 5 }
+  ],
+  "archetypes": {
+    "talking_head_educational": {
+      "label": "Talking-Head Authority / Educational / B2B Explainer",
+      "typical_duration_min": [8, 25],
+      "weights": { "P1": 10, "P2": 20, "P3": 15, "P4": 12, "P5": 18, "P6": 10, "P7": 10, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [65, 75],
+        "apv_pct": [35, 55],
+        "visual_beat_cadence_sec": [8, 18],
+        "audio_lra_lu": [4, 7]
+      }
+    },
+    "documentary_video_essay": {
+      "label": "Documentary / Investigative / Video Essay",
+      "typical_duration_min": [15, 60],
+      "weights": { "P1": 10, "P2": 20, "P3": 15, "P4": 10, "P5": 20, "P6": 12, "P7": 8, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [70, 80],
+        "apv_pct": [35, 55],
+        "visual_beat_cadence_sec": [5, 15],
+        "audio_lra_lu": [6, 11]
+      }
+    },
+    "motion_graphics_programmatic_faceless": {
+      "label": "Motion-Graphics / 2D-3D Animation / Programmatic / Faceless",
+      "typical_duration_min": [8, 25],
+      "weights": { "P1": 10, "P2": 20, "P3": 8, "P4": 22, "P5": 18, "P6": 9, "P7": 8, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [70, 80],
+        "apv_pct": [40, 60],
+        "visual_beat_cadence_sec": [3, 8],
+        "audio_lra_lu": [4, 7]
+      }
+    },
+    "screen_capture_technical_tutorial": {
+      "label": "Screen-Capture / Technical Walkthrough / Software & Coding Tutorial",
+      "typical_duration_min": [10, 45],
+      "weights": { "P1": 10, "P2": 18, "P3": 15, "P4": 12, "P5": 15, "P6": 12, "P7": 10, "P8": 8 },
+      "targets": {
+        "hook_30s_retention_pct": [65, 75],
+        "apv_pct": [35, 50],
+        "visual_beat_cadence_sec": [10, 25],
+        "audio_lra_lu": [4, 6]
+      }
+    },
+    "video_podcast_interview": {
+      "label": "Video Podcast / Multi-Cam Interview / Roundtable",
+      "typical_duration_min": [30, 120],
+      "weights": { "P1": 10, "P2": 25, "P3": 15, "P4": 5, "P5": 20, "P6": 10, "P7": 10, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [75, 85],
+        "apv_pct": [25, 45],
+        "visual_beat_cadence_sec": [15, 35],
+        "audio_lra_lu": [4, 6]
+      }
+    },
+    "vlog_travel_gear_review": {
+      "label": "Vlog / Travel / Lifestyle / Cinema & Gear Review",
+      "typical_duration_min": [10, 30],
+      "weights": { "P1": 12, "P2": 18, "P3": 20, "P4": 7, "P5": 20, "P6": 8, "P7": 10, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [68, 78],
+        "apv_pct": [40, 55],
+        "visual_beat_cadence_sec": [4, 12],
+        "audio_lra_lu": [5, 9]
+      }
+    },
+    "entertainment_challenge_gaming": {
+      "label": "High-Retention Entertainment / Challenge / Gaming Long-Form",
+      "typical_duration_min": [10, 35],
+      "weights": { "P1": 10, "P2": 18, "P3": 12, "P4": 10, "P5": 27, "P6": 8, "P7": 10, "P8": 5 },
+      "targets": {
+        "hook_30s_retention_pct": [78, 88],
+        "apv_pct": [50, 70],
+        "visual_beat_cadence_sec": [2, 8],
+        "audio_lra_lu": [5, 8]
+      }
+    },
+    "hybrid_archival_ai_assisted": {
+      "label": "Hybrid Live-Action + Archival / AI-Assisted Long-Form",
+      "typical_duration_min": [10, 40],
+      "weights": { "P1": 10, "P2": 20, "P3": 14, "P4": 12, "P5": 18, "P6": 11, "P7": 8, "P8": 7 },
+      "targets": {
+        "hook_30s_retention_pct": [70, 80],
+        "apv_pct": [38, 55],
+        "visual_beat_cadence_sec": [5, 14],
+        "audio_lra_lu": [5, 8]
+      }
+    }
+  },
+  "numeric_benchmarks": {
+    "video": {
+      "preferred_upload_resolutions": ["3840x2160", "2560x1440"],
+      "minimum_resolution": "1920x1080",
+      "scan_type": "progressive",
+      "frame_rate_mode": "CFR",
+      "gop_length_ratio_to_fps": 0.5,
+      "consecutive_b_frames": 2,
+      "sdr_nclc_tags": "1-1-1",
+      "sdr_color_space": "bt709",
+      "hdr_color_space": "bt2020nc",
+      "hdr_transfers": ["smpte2084", "arib-std-b67"],
+      "recommended_pro_sdr_bitrate_mbps": {
+        "1080p30": [15, 25],
+        "1080p60": [24, 35],
+        "1440p30": [24, 35],
+        "4k30": [50, 80],
+        "4k60": [75, 100]
+      },
+      "hdr_bitrate_multiplier": 1.25
+    },
+    "audio": {
+      "integrated_lufs_target": -14.0,
+      "integrated_lufs_tolerance": 1.0,
+      "true_peak_max_dbtp": -1.0,
+      "true_peak_hard_fail_dbtp": -0.3,
+      "sample_rate_hz": 48000,
+      "aac_bitrate_kbps_min": 256,
+      "aac_bitrate_kbps_preferred": 384,
+      "noise_floor_max_dbfs": -55,
+      "dialogue_to_music_duck_db": [-24, -18],
+      "dialogue_phase_correlation_min": 0.5,
+      "lip_sync_strict_ms": [-45, 45],
+      "lip_sync_hard_limit_ms": [-125, 45]
+    },
+    "safe_zones_1080p_px": {
+      "ctv_overscan_margin_all_sides": 100,
+      "mobile_and_cc_bottom_clearance": 225,
+      "top_overlay_clearance": 120,
+      "bottom_right_watermark_box": [380, 150],
+      "end_screen_duration_sec_recommended": [15, 20],
+      "end_screen_duration_sec_minimum": 5,
+      "end_screen_video_card_px": [640, 360],
+      "end_screen_subscribe_circle_px": 250
+    },
+    "accessibility": {
+      "wcag_contrast_normal_min": 4.5,
+      "wcag_contrast_large_min": 3.0,
+      "min_mobile_readable_font_px_1080p": 36,
+      "subtitle_cps_target_max": 17,
+      "subtitle_cps_hard_max": 20,
+      "subtitle_max_lines": 2,
+      "subtitle_chars_per_line": [32, 42],
+      "pse_max_flashes_per_sec": 3
+    },
+    "midroll_monetization": {
+      "min_video_length_sec": 480,
+      "natural_breakpoint_interval_min": [3, 5],
+      "natural_pause_duration_sec": [0.5, 1.5]
+    }
+  },
+  "consultation_contract": {
+    "required_inputs": [
+      "archetype_key",
+      "target_delivery_spec",
+      "packaging_variants",
+      "monetization_and_policy_context",
+      "asset_or_metrics"
+    ],
+    "required_outputs": [
+      "release_verdict",
+      "p0_gate_matrix",
+      "weighted_pillar_scores",
+      "total_score",
+      "timecoded_defect_log",
+      "pass5_studio_checklist"
+    ]
+  }
+}
