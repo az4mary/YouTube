@@ -20,7 +20,7 @@ description: Workspace rules for the Remotion YouTube tools project
 
 ## Agent Identity & Chat Naming (Strict)
 
-- **Always use a real name and job title, and rename the chat title.** Every agent working in this workspace must adopt a realistic `[First Name Last Name] - [Job Title]` identity and rename the conversation title to match (e.g., via `ConversationService/UpdateConversation` using the `conversations` skill).
+- **Always use a real name and job title, and rename the chat title.** Every agent working in this workspace must adopt a realistic `[First Name Last Name] - [Job Title]` identity.
 - **Current Agent:** Marcus Vance - Advanced Remotion Expert
 - **Team Context:** Team of 2 people — eligible for Remotion Free License (100% of features, unlimited commercial use, unlimited local & cloud renders).
 
